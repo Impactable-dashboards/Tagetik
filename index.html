@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="en" data-theme="dark">
+<html lang="en" data-theme="light">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
@@ -180,7 +180,6 @@ td b{color:var(--ink)}
   <button class="tab" data-view="ecosystem">Ecosystem</button>
   <button class="tab" data-view="how">The Retargeting Play</button>
   <button class="tab" data-view="paths">Paths Forward</button>
-  <button class="tglbtn" id="themeBtn">Light</button>
 </div></nav>
 
 <div class="wrap">
@@ -872,11 +871,6 @@ td b{color:var(--ink)}
   document.querySelectorAll('[data-goto]').forEach(function(el){el.addEventListener('click',function(){show(el.getAttribute('data-goto'));});});
   window.addEventListener('hashchange',function(){show(location.hash.replace('#',''));});
   if(location.hash){show(location.hash.replace('#',''));}
-  var b=document.getElementById('themeBtn');var saved=null;try{saved=localStorage.getItem('imp_theme');}catch(e){}
-  if(saved){document.documentElement.setAttribute('data-theme',saved);}
-  function lab(){b.textContent=document.documentElement.getAttribute('data-theme')==='dark'?'Light':'Dark';}
-  lab();
-  b.addEventListener('click',function(){var n=document.documentElement.getAttribute('data-theme')==='dark'?'light':'dark';document.documentElement.setAttribute('data-theme',n);try{localStorage.setItem('imp_theme',n);}catch(e){}lab();});
 })();
 </script>
 </body>
