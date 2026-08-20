@@ -1,0 +1,883 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>CCH Tagetik | Demand Intelligence Room</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo+Black&family=DM+Sans:opsz,wght@9..40,400;9..40,500;9..40,700&family=Fraunces:ital,opsz,wght@1,9..144,400;1,9..144,500&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet">
+<!-- ================= RECOMMENDATION VARIABLES (single source of truth) =================
+THESIS: You already win the top of the funnel (massive organic, heavy paid search, large following). The gap is converting that warm traffic. LinkedIn is the only platform that sees website traffic from every source and layers firmographic filters on top, so a segmented retargeting framework converts more ICP-fit warm traffic and lifts the ROI of everything already spent.
+ENTRY MOTION: A segmented LinkedIn retargeting framework on existing all-source warm traffic, firmographically qualified to ICP.
+RECOMMENDED OPTION: Option 1 (the retargeting framework), pinned. Option 2 adds ABM, persona expansion, and CRM-connected measurement. Option 3 adds Google/LinkedIn integrated scaling and extend.
+GOOGLE ROLE: Already running and strong; LinkedIn retargeting raises its ROI and hedges rising CPC and AI-summary click erosion. No spend figures asserted anywhere.
+CHANNEL ORDER: Retargeting framework (Connect) -> ABM + persona expansion + measurement (Intelligence) -> integrated scaling and Extend (later).
+HERO SEGMENTS: Pinned native = The Group Controller in a Regulated House. Combos = The BPC Refugee, The Mandate-Bound Reporter.
+FOLLOWERS: about 34,000 on the main CCH Tagetik page (verified), more across regional pages. GEOGRAPHY: North America + Western Europe (default, unconfirmed).
+==================================================================================== -->
+<style>
+:root{
+  --asphalt:#0A0A0C;--concrete:#15151A;--court:#22222A;--bone:#F4F1EA;--chalk:#D8D4C8;
+  --navy:#0D2D5E;--navy-deep:#071A38;--blue:#1B9BD1;--blue-soft:#5BB8E0;
+  --canopy:#D4FF3D;--moss:#7BAA3E;--terracotta:#C4521F;--clay:#FFB627;
+  --panel-deep:#071A38;--panel-mid:#0D2D5E;
+  --bg:var(--asphalt);--surface:var(--concrete);--card:var(--court);
+  --ink:var(--bone);--soft:rgba(216,212,200,.86);--muted:rgba(216,212,200,.6);
+  --line:rgba(255,255,255,.10);--line-strong:rgba(255,255,255,.18);
+  --canopy-text:#D4FF3D;--moss-text:#7BAA3E;--clay-text:#FFB627;--blue-text:#5BB8E0;--terra-text:#E0794A;
+  --chip:rgba(255,255,255,.06);
+  --barcanopy:#D4FF3D;--barblue:#1B9BD1;--barclay:#FFB627;--barmoss:#7BAA3E;--barterra:#C4521F;--barnavy:#5BB8E0;
+}
+[data-theme="light"]{
+  --bg:var(--bone);--surface:#FFFFFF;--card:#FFFFFF;
+  --ink:#15151A;--soft:#3a3a3a;--muted:#5c5c5c;
+  --line:rgba(10,10,12,.12);--line-strong:rgba(10,10,12,.20);
+  --canopy-text:#5C7200;--moss-text:#4a7a20;--clay-text:#8a5e00;--blue-text:#0f6a92;--terra-text:#9c3d13;
+  --chip:rgba(10,10,12,.05);
+}
+*{box-sizing:border-box}html,body{margin:0;padding:0}
+body{background:var(--bg);color:var(--ink);font-family:"DM Sans",system-ui,sans-serif;line-height:1.55;-webkit-font-smoothing:antialiased}
+h1,h2,h3,h4{font-family:"Archivo Black",sans-serif;font-weight:400;letter-spacing:-.01em;line-height:1.13;color:var(--ink)}
+.mono{font-family:"JetBrains Mono",monospace}.fr{font-family:"Fraunces",serif;font-style:italic;font-weight:400}
+a{color:var(--blue-text)}
+.nav{position:sticky;top:0;z-index:50;background:color-mix(in srgb,var(--bg) 92%,transparent);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+.nav-inner{max-width:1080px;margin:0 auto;display:flex;align-items:center;gap:6px;padding:10px 16px;overflow-x:auto}
+.brandtag{font-family:"JetBrains Mono",monospace;font-size:11px;letter-spacing:.12em;text-transform:uppercase;color:var(--canopy-text);white-space:nowrap;margin-right:8px}
+.tab{flex:none;background:none;border:none;color:var(--muted);font-family:"JetBrains Mono",monospace;font-size:12.5px;padding:7px 11px;border-radius:8px;cursor:pointer;white-space:nowrap}
+.tab:hover{color:var(--ink);background:var(--chip)}.tab.active{color:var(--ink);background:var(--chip);box-shadow:inset 0 -2px 0 var(--blue)}
+.tglbtn{flex:none;margin-left:auto;background:var(--chip);border:1px solid var(--line-strong);color:var(--ink);border-radius:999px;padding:6px 12px;font-size:12px;cursor:pointer;font-family:"JetBrains Mono",monospace}
+.wrap{max-width:1080px;margin:0 auto;padding:26px 20px 90px}
+.view{display:none;animation:fade .25s ease}.view.active{display:block}
+@keyframes fade{from{opacity:0;transform:translateY(6px)}to{opacity:1;transform:none}}
+.kicker{font-family:"JetBrains Mono",monospace;font-size:12px;letter-spacing:.14em;text-transform:uppercase;color:var(--muted);margin:0 0 8px}
+h2.sec{font-size:clamp(21px,3.2vw,30px);margin:0 0 8px}h3.sub{font-size:clamp(17px,2.4vw,21px);margin:30px 0 6px}
+p{font-size:15px;color:var(--soft);margin:10px 0}.lead{font-size:16px;color:var(--soft);max-width:76ch}.small{font-size:13px;color:var(--muted)}
+strong,b{color:var(--ink)}
+.evi{font-family:"JetBrains Mono",monospace;font-size:12px;color:var(--muted);margin-top:6px}.evi b{color:var(--canopy-text);font-weight:600}
+.hero{background:var(--panel-deep);border:1px solid rgba(212,255,61,.32);border-radius:18px;padding:32px 30px;color:#F4F1EA;position:relative;overflow:hidden}
+.hero .eyebrow{color:#D4FF3D;font-family:"JetBrains Mono",monospace;font-size:12px;letter-spacing:.14em;text-transform:uppercase}
+.hero h1{color:#F4F1EA;font-size:clamp(27px,5vw,44px);margin:10px 0 14px;max-width:24ch}
+.hero p{color:rgba(216,212,200,.9);font-size:16px;max-width:72ch}.hero .fr{color:#D4FF3D}
+.dark-panel{--canopy-text:#D4FF3D}
+.dark-panel .btn.ghost{border-color:rgba(255,255,255,.25);color:rgba(255,255,255,.78)}
+.dark-panel .btn.ghost:hover{border-color:rgba(255,255,255,.6);color:#fff}
+.btn{display:inline-block;font-family:"JetBrains Mono",monospace;font-size:13px;padding:11px 18px;border-radius:10px;text-decoration:none;cursor:pointer;border:1px solid transparent}
+.btn.primary{background:var(--canopy);color:#0A0A0C;font-weight:600}.btn.primary:hover{filter:brightness(1.05)}
+.btn.ghost{background:transparent;border:1px solid var(--line-strong);color:var(--ink)}
+.btnrow{display:flex;flex-wrap:wrap;gap:12px;margin-top:22px}
+.grid{display:grid;gap:16px}.g2{grid-template-columns:repeat(2,1fr)}.g3{grid-template-columns:repeat(3,1fr)}
+@media(max-width:760px){.g2,.g3{grid-template-columns:1fr}}
+.card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:20px}.card h4{font-size:16px;margin:0 0 8px}
+.movecard{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:18px 20px;border-left:4px solid var(--blue);cursor:pointer;transition:border-color .15s}
+.movecard:hover{border-left-color:var(--canopy)}
+.movecard .step{font-family:"JetBrains Mono",monospace;font-size:11px;letter-spacing:.1em;color:var(--muted)}
+.movecard h4{margin:4px 0 6px;font-size:17px}.movecard .go{font-family:"JetBrains Mono",monospace;font-size:12px;color:var(--blue-text);margin-top:8px}
+.statbar{display:flex;flex-wrap:wrap;gap:14px;margin:22px 0}
+.stat{background:var(--chip);border:1px solid var(--line);border-radius:12px;padding:14px 18px;flex:1;min-width:150px}
+.stat .n{font-family:"Archivo Black",sans-serif;font-size:24px;color:var(--ink)}.stat .l{font-size:12.5px;color:var(--muted);margin-top:2px}
+.why{background:var(--chip);border-radius:8px;padding:10px 12px;margin-top:10px;font-size:13.5px;color:var(--soft)}.why b{color:var(--canopy-text)}
+[data-theme="dark"] .why{background:rgba(255,255,255,.05)}
+figure{margin:22px 0}figcaption{font-size:12.5px;color:var(--muted);margin-top:8px;font-family:"JetBrains Mono",monospace}
+svg{width:100%;height:auto;display:block}.scroll{overflow-x:auto}
+table{border-collapse:collapse;width:100%;font-size:13.5px;margin-top:14px;min-width:600px}
+th,td{text-align:left;padding:10px 12px;border-bottom:1px solid var(--line);vertical-align:top;color:var(--soft)}
+th{font-family:"JetBrains Mono",monospace;font-size:11px;letter-spacing:.08em;text-transform:uppercase;color:var(--muted);border-bottom:1px solid var(--line-strong)}
+td b{color:var(--ink)}
+.badge{font-family:"JetBrains Mono",monospace;font-size:10.5px;padding:2px 8px;border-radius:999px;white-space:nowrap;border:1px solid var(--line-strong);color:var(--soft)}
+.bg-high{color:var(--moss-text);border-color:rgba(123,170,62,.5)}.bg-med{color:var(--clay-text);border-color:rgba(255,182,39,.45)}.bg-low{color:var(--muted)}
+.prof{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:20px;border-left:4px solid var(--line-strong);margin-bottom:14px}
+.prof.ind{border-left-color:var(--canopy)}.prof.plan{border-left-color:var(--blue)}.prof.erp{border-left-color:var(--terracotta)}
+.prof .phead{display:flex;flex-wrap:wrap;align-items:baseline;gap:8px 12px}
+.prof h4{font-size:18px;margin:0}.prof .camp{font-family:"JetBrains Mono",monospace;font-size:11px;color:var(--muted)}
+.prof .take{background:var(--chip);border-radius:8px;padding:11px 13px;margin:12px 0 4px;font-size:13.5px;color:var(--soft)}
+.prof .take b{color:var(--canopy-text)}[data-theme="dark"] .prof .take{background:rgba(255,255,255,.05)}
+.dl{display:grid;grid-template-columns:150px 1fr;gap:7px 16px;margin-top:12px;font-size:13px}
+.dl dt{color:var(--ink);font-family:"JetBrains Mono",monospace;font-size:10.5px;letter-spacing:.03em;text-transform:uppercase;padding-top:1px}
+.dl dd{margin:0;color:var(--soft)}
+@media(max-width:560px){.dl{grid-template-columns:1fr;gap:1px}.dl dt{margin-top:9px}}
+.hcard{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:20px;border-left:5px solid var(--blue);margin-bottom:14px}
+.hcard.native{border-left-color:var(--canopy)}
+.hcard.pinned{background:var(--panel-deep);border:1px solid rgba(212,255,61,.5);border-left:5px solid var(--canopy);color:#F4F1EA}
+.hcard.pinned h4,.hcard.pinned p{color:#F4F1EA}.hcard.pinned .hr b{color:#F4F1EA}
+.pinflag{display:inline-block;font-family:"JetBrains Mono",monospace;font-size:11px;letter-spacing:.08em;text-transform:uppercase;color:#0A0A0C;background:#D4FF3D;border-radius:999px;padding:3px 9px;margin-bottom:8px;font-weight:600}
+.htag{font-family:"JetBrains Mono",monospace;font-size:11.5px;padding:3px 9px;border-radius:999px;background:var(--chip);margin-left:8px}
+.htag.native{color:var(--canopy-text);border:1px solid rgba(212,255,61,.4)}.htag.combo{color:var(--blue-text);border:1px solid rgba(27,155,209,.4)}
+.hcard.pinned .htag.native{color:#D4FF3D;background:rgba(212,255,61,.1)}
+.hr{display:grid;grid-template-columns:110px 1fr;gap:8px 14px;padding:8px 0;border-top:1px solid var(--line);font-size:13.5px;color:var(--soft);margin-top:8px}
+.hcard.pinned .hr{border-top-color:rgba(255,255,255,.14);color:rgba(216,212,200,.92)}
+.hr b{color:var(--ink);font-family:"JetBrains Mono",monospace;font-size:11px;letter-spacing:.02em}
+@media(max-width:560px){.hr{grid-template-columns:1fr;gap:2px}}
+/* TAG FORM */
+.tag{display:inline-block;font-family:"JetBrains Mono",monospace;font-size:11.5px;line-height:1.45;padding:3px 9px;border-radius:6px;margin:0 5px 6px 0;border:1px solid var(--line-strong);color:var(--soft);background:var(--chip)}
+.tag.tt{color:var(--blue-text);border-color:rgba(27,155,209,.4);background:rgba(27,155,209,.09)}
+.tag.sn{color:var(--moss-text);border-color:rgba(123,170,62,.45);background:rgba(123,170,62,.12)}
+.tag.ind{color:var(--clay-text);border-color:rgba(255,182,39,.4);background:rgba(255,182,39,.13)}
+.tag.sz{color:var(--terra-text);border-color:rgba(196,82,31,.4);background:rgba(196,82,31,.1)}
+.tag.sk{color:var(--canopy-text);border-color:rgba(123,170,62,.4);background:rgba(212,255,61,.12)}
+.tag.ex{color:var(--muted);border-color:var(--line-strong);background:transparent}
+.hcard.pinned .tag{background:rgba(255,255,255,.08);border-color:rgba(255,255,255,.2);color:rgba(216,212,200,.92)}
+.hcard.pinned .tag.sk{color:#D4FF3D;border-color:rgba(212,255,61,.45);background:rgba(212,255,61,.14)}
+.fgroup{display:grid;grid-template-columns:118px 1fr;gap:8px 14px;padding:10px 0;border-top:1px solid var(--line);align-items:start}
+.fgroup:first-of-type{border-top:none}
+.flabel{font-family:"JetBrains Mono",monospace;font-size:10.5px;letter-spacing:.03em;text-transform:uppercase;color:var(--ink);padding-top:5px}
+.hcard.pinned .flabel{color:rgba(216,212,200,.92)}
+.hcard.pinned .fgroup{border-top-color:rgba(255,255,255,.14)}
+.ftags{display:flex;flex-wrap:wrap}
+@media(max-width:560px){.fgroup{grid-template-columns:1fr;gap:3px}}
+.persona{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:18px 20px;border-left:4px solid var(--clay);margin-bottom:14px}
+.persona h4{font-size:16px;margin:0 0 2px}.persona .why{margin:8px 0 12px}
+.statusrow{display:flex;align-items:flex-start;gap:10px;padding:11px 0;border-top:1px solid var(--line);font-size:14px;color:var(--soft)}
+.statusrow:first-child{border-top:none}
+.sbadge{font-family:"JetBrains Mono",monospace;font-size:10.5px;letter-spacing:.06em;padding:3px 9px;border-radius:999px;white-space:nowrap;flex:none;min-width:74px;text-align:center;margin-top:1px}
+.s-run{color:var(--moss-text);border:1px solid rgba(123,170,62,.5)}.s-build{color:var(--clay-text);border:1px solid rgba(255,182,39,.45)}
+.s-later{color:var(--muted);border:1px solid var(--line-strong)}.s-start{color:#0A0A0C;background:var(--canopy);font-weight:600;border:1px solid var(--canopy)}
+.pill{display:inline-block;font-family:"JetBrains Mono",monospace;font-size:10px;letter-spacing:.05em;color:var(--muted);border:1px solid var(--line);border-radius:999px;padding:2px 7px;margin-left:6px}
+.chstack{display:flex;flex-direction:column;gap:14px;margin-top:16px}
+.chcard{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:18px 20px;border-left:4px solid var(--blue)}
+.chcard.create{border-left-color:var(--canopy)}.chcard.connect{border-left-color:var(--blue)}
+.chcard.capture{border-left-color:var(--terracotta)}.chcard.extend{border-left-color:var(--clay)}.chcard.activate{border-left-color:var(--moss)}
+.chhead{display:flex;flex-wrap:wrap;align-items:baseline;gap:8px 12px;margin-bottom:6px}
+.chlabel{font-family:"JetBrains Mono",monospace;font-size:11px;letter-spacing:.1em;text-transform:uppercase}
+.chcard.create .chlabel{color:var(--canopy-text)}.chcard.connect .chlabel{color:var(--blue-text)}
+.chcard.capture .chlabel{color:var(--terra-text)}.chcard.extend .chlabel{color:var(--clay-text)}.chcard.activate .chlabel{color:var(--moss-text)}
+.chhead h4{font-size:16px;margin:0}.chtags{margin-left:auto;font-family:"JetBrains Mono",monospace;font-size:11px;color:var(--muted)}
+.videowrap{position:relative;padding-bottom:56.25%;height:0;border-radius:12px;overflow:hidden;margin-top:16px;border:1px solid var(--line)}
+.videowrap iframe{position:absolute;top:0;left:0;width:100%;height:100%}
+.reslist{display:flex;flex-direction:column;gap:10px;margin-top:14px}
+.reslink{display:flex;gap:12px;align-items:baseline;background:var(--chip);border:1px solid var(--line);border-radius:10px;padding:12px 14px;text-decoration:none}
+.reslink:hover{border-color:var(--blue)}
+.reslink .rk{font-family:"JetBrains Mono",monospace;font-size:10.5px;color:var(--canopy-text);white-space:nowrap;flex:none;text-transform:uppercase;letter-spacing:.04em;padding-top:2px}
+.reslink .rt{color:var(--ink);font-size:14px;font-weight:700}.reslink .rd{color:var(--muted);font-size:12.5px}
+.golink{display:inline-block;margin-top:12px;font-family:"JetBrains Mono",monospace;font-size:12px;color:var(--blue-text);text-decoration:none;border-bottom:1px solid transparent}
+.golink:hover{border-bottom-color:var(--blue-text)}
+.matrix{border-collapse:separate;border-spacing:0;width:100%;min-width:720px;font-size:13.5px;margin-top:16px}
+.matrix th,.matrix td{padding:12px 14px;border-bottom:1px solid var(--line);text-align:left;vertical-align:top;color:var(--soft)}
+.matrix thead th{border-bottom:1px solid var(--line-strong);vertical-align:bottom}
+.matrix .rowlabel{font-family:"JetBrains Mono",monospace;font-size:11px;letter-spacing:.04em;text-transform:uppercase;color:var(--muted);width:150px}
+.opthead{font-family:"Archivo Black",sans-serif;font-size:15px;color:var(--ink)}
+.optprice{font-family:"JetBrains Mono",monospace;font-size:12px;color:var(--muted);margin-top:4px;display:block}
+.rechead{background:#071A38;border-top:3px solid var(--canopy);border-radius:10px 10px 0 0;color:#F4F1EA}
+.rechead .opthead{color:#F4F1EA}.rechead .optprice{color:#D4FF3D}
+.recpill{display:inline-block;font-family:"JetBrains Mono",monospace;font-size:9.5px;letter-spacing:.06em;text-transform:uppercase;color:#0A0A0C;background:#D4FF3D;border-radius:999px;padding:2px 7px;margin-bottom:6px;font-weight:600}
+.rec{background:rgba(27,155,209,.06)}[data-theme="dark"] .rec{background:rgba(212,255,61,.05)}
+.ck{color:#3f6a1c;font-weight:700}[data-theme="dark"] .ck{color:#7BAA3E}.pt{color:var(--clay-text);font-weight:700}
+.cta{background:var(--panel-deep);border:1px solid rgba(212,255,61,.32);border-radius:18px;padding:32px 30px;margin-top:34px;color:#F4F1EA;text-align:center}
+.cta h3{color:#F4F1EA;font-size:clamp(22px,3.5vw,30px);margin:0 0 10px}
+.cta p{color:rgba(216,212,200,.9);max-width:60ch;margin:0 auto 18px}
+.notebar{background:var(--chip);border:1px solid var(--line);border-radius:10px;padding:12px 16px;margin-top:14px;font-size:13px;color:var(--soft)}
+@media(max-width:640px){.hero{padding:24px 20px}}
+</style>
+</head>
+<body>
+
+<nav class="nav"><div class="nav-inner">
+  <span class="brandtag">Impactable &times; CCH Tagetik</span>
+  <button class="tab active" data-view="overview">Overview</button>
+  <button class="tab" data-view="whitespace">White Space</button>
+  <button class="tab" data-view="targeting">Targeting</button>
+  <button class="tab" data-view="ecosystem">Ecosystem</button>
+  <button class="tab" data-view="how">The Retargeting Play</button>
+  <button class="tab" data-view="paths">Paths Forward</button>
+  <button class="tglbtn" id="themeBtn">Light</button>
+</div></nav>
+
+<div class="wrap">
+
+<section class="view active" id="overview">
+  <div class="hero dark-panel">
+    <p class="eyebrow">Demand Intelligence Room</p>
+    <h1>You already win the top of the funnel. Now <span class="fr">convert</span> the traffic you pay for.</h1>
+    <p>Massive organic reach, a heavy paid search program, and a large company-page following bring the right companies to your site every day. The gap is what happens next. LinkedIn is the only platform that can see that traffic from every source and layer firmographic filters on top, so you stay in front of the ICP-fit warm buyers and convert more of them. A properly segmented retargeting framework lifts the ROI of everything you already spend, and hedges against Google's rising costs and shrinking clicks as AI answers eat the search page.</p>
+    <div class="btnrow">
+      <a class="btn primary" href="https://landbot.online/v3/H-2201411-ZNNL8EM9RF7C2XAC/index.html" target="_blank" rel="noopener">Book the strategy call</a>
+      <button class="btn ghost" data-goto="how">See the retargeting play</button>
+    </div>
+  </div>
+  <h3 class="sub">The sequence, in five moves</h3>
+  <p class="lead">Each move links to the tab that backs it with verified data. The order is the strategy: convert the warm traffic first, then prove it, then scale.</p>
+  <div class="grid g2" style="margin-top:16px">
+    <div class="movecard" data-goto="whitespace"><div class="step">Move 01 / Position</div><h4>Own compliance-grade depth as the headline</h4><p>Ten rivals crowd into unified and AI. Nobody leads with regulatory and statutory depth, the one lane the planning-first tools cannot claim and the ERP incumbents only rent with their whole stack. This is the message the retargeting carries.</p><div class="go">Open White Space &rarr;</div></div>
+    <div class="movecard" data-goto="targeting"><div class="step">Move 02 / Audience</div><h4>Define the ICP-fit slice of your warm traffic</h4><p>Not all site traffic is worth chasing. Firmographic filters keep spend on the Office of the CFO at regulated, multi-entity enterprises, expressed as segments you can see and adjust.</p><div class="go">Open Targeting &rarr;</div></div>
+    <div class="movecard" data-goto="ecosystem"><div class="step">Move 03 / The gap</div><h4>The warm traffic is not being qualified</h4><p>Organic, paid search, and a large following all run well. The layer to add is a segmented LinkedIn retargeting motion that filters that traffic to ICP and keeps converting it, rather than letting it leak.</p><div class="go">Open Ecosystem &rarr;</div></div>
+    <div class="movecard" data-goto="how"><div class="step">Move 04 / Convert</div><h4>A six-month retargeting framework</h4><p>See website traffic from every source, layer ICP filters, and stage the follow-up so you cut non-ICP noise and convert more warm buyers. The ROI multiplier on Google and organic.</p><div class="go">Open The Retargeting Play &rarr;</div></div>
+    <div class="movecard" data-goto="paths"><div class="step">Move 05 / Start small</div><h4>The framework first, earn the rest</h4><p>Stand up the retargeting framework on the traffic you already have, prove the lift, then expand to account-based marketing, persona expansion, and scale.</p><div class="go">Open Paths Forward &rarr;</div></div>
+  </div>
+  <p class="small" style="margin-top:26px">Built from public sources with no account access. Ad presence, competitor creative, martech, follower counts, and analyst positions were verified directly; estimates are indicative, not forecasts, and open questions are flagged rather than filled in. No ad spend figures are asserted anywhere. Geography defaults to North America plus Western Europe pending confirmation.</p>
+</section>
+<section class="view" id="whitespace">
+  <p class="kicker">Where the market is open</p>
+  <h2 class="sec">White Space</h2>
+  <p class="lead">Read as a list, the field is ten near-identical logos all claiming a unified, AI-powered platform. Read structurally, it splits three ways by what actually pulls the buyer, and that split is where the opening is. All ten are drawn from the fourteen vendors Gartner evaluated in the December 2025 Magic Quadrant for Financial Planning Software.</p>
+
+  <div class="grid g3" style="margin-top:18px">
+    <div class="card" style="border-top:3px solid var(--barterra)"><h4>ERP-gravity incumbents</h4><p>Oracle, SAP, Workday. They win when the buyer already runs their stack. The pull is data gravity, not finance-domain neutrality.</p></div>
+    <div class="card" style="border-top:3px solid var(--barcanopy)"><h4>Independent unified platforms</h4><p>CCH Tagetik, OneStream, Board. ERP-agnostic, unifying close, consolidation, planning, and reporting. This is your home, and the platform story here is a tie.</p></div>
+    <div class="card" style="border-top:3px solid var(--barblue)"><h4>Planning-first challengers</h4><p>Anaplan, Pigment, Planful, Vena, Prophix. They win on planning agility, UX, and price. Lighter on statutory close and regulatory reporting.</p></div>
+  </div>
+
+  <figure><figcaption style="margin:0 0 8px">Positioning map. The upper-right, independent and compliance-grade, is thinly occupied and is where CCH Tagetik can own the conversation.</figcaption>
+  <div class="scroll"><svg viewBox="0 0 720 470" role="img" style="min-width:620px">
+    <line x1="70" y1="410" x2="690" y2="410" stroke="var(--line-strong)" stroke-width="1.5"/>
+    <line x1="70" y1="40" x2="70" y2="410" stroke="var(--line-strong)" stroke-width="1.5"/>
+    <text x="380" y="450" text-anchor="middle" fill="var(--muted)" font-family="JetBrains Mono" font-size="13">Planning agility  &rarr;  Close and regulatory depth</text>
+    <text x="30" y="225" text-anchor="middle" fill="var(--muted)" font-family="JetBrains Mono" font-size="13" transform="rotate(-90 30 225)">ERP-locked  &rarr;  Independent</text>
+    <rect x="430" y="55" width="250" height="150" fill="var(--barcanopy)" opacity="0.08"/>
+    <text x="555" y="80" text-anchor="middle" fill="var(--canopy-text)" font-family="JetBrains Mono" font-size="12">OPEN LANE</text>
+    <g font-family="DM Sans" font-size="12.5">
+    <circle cx="560" cy="120" r="8" fill="var(--barcanopy)"/><text x="560" y="112" text-anchor="middle" fill="var(--ink)" font-weight="700">CCH Tagetik</text>
+    <circle cx="500" cy="150" r="7" fill="var(--barnavy)"/><text x="500" y="172" text-anchor="middle" fill="var(--soft)">OneStream</text>
+    <circle cx="410" cy="180" r="7" fill="var(--barnavy)"/><text x="410" y="202" text-anchor="middle" fill="var(--soft)">Board</text>
+    <circle cx="230" cy="150" r="7" fill="var(--barblue)"/><text x="230" y="140" text-anchor="middle" fill="var(--soft)">Anaplan</text>
+    <circle cx="180" cy="210" r="7" fill="var(--barblue)"/><text x="180" y="232" text-anchor="middle" fill="var(--soft)">Pigment</text>
+    <circle cx="250" cy="250" r="6" fill="var(--barblue)"/><text x="250" y="270" text-anchor="middle" fill="var(--soft)">Planful</text>
+    <circle cx="200" cy="300" r="6" fill="var(--barblue)"/><text x="200" y="320" text-anchor="middle" fill="var(--soft)">Vena</text>
+    <circle cx="300" cy="300" r="6" fill="var(--barblue)"/><text x="300" y="320" text-anchor="middle" fill="var(--soft)">Prophix</text>
+    <circle cx="540" cy="340" r="7" fill="var(--barterra)"/><text x="540" y="362" text-anchor="middle" fill="var(--soft)">Oracle</text>
+    <circle cx="470" cy="360" r="7" fill="var(--barterra)"/><text x="470" y="382" text-anchor="middle" fill="var(--soft)">SAP</text>
+    <circle cx="330" cy="360" r="6" fill="var(--barterra)"/><text x="330" y="382" text-anchor="middle" fill="var(--soft)">Workday</text>
+    </g>
+  </svg></div></figure>
+
+  <h3 class="sub">The comparison, at a glance</h3>
+  <div class="scroll"><table>
+    <thead><tr><th>Vendor</th><th>Camp</th><th>Primary audience</th><th>G2</th><th>Key differentiator</th><th>Regulatory depth</th></tr></thead>
+    <tbody>
+      <tr><td><b>CCH Tagetik</b></td><td>Independent</td><td>Regulated enterprise, CFO office</td><td>4.3</td><td>Unified close plus regulatory depth</td><td><span class="badge bg-high">Strong, headline</span></td></tr>
+      <tr><td><b>OneStream</b></td><td>Independent</td><td>Enterprise finance</td><td>4.6</td><td>Unified Digital Finance Cloud</td><td><span class="badge bg-high">Strong</span></td></tr>
+      <tr><td><b>Board</b></td><td>Independent</td><td>Enterprise, EMEA strong</td><td>Leader</td><td>Unified BI plus CPM plus predictive</td><td><span class="badge bg-med">Moderate</span></td></tr>
+      <tr><td><b>Anaplan</b></td><td>Planning-first</td><td>Enterprise, cross-function</td><td>4.6</td><td>Connected operational planning</td><td><span class="badge bg-low">Light, newer</span></td></tr>
+      <tr><td><b>Pigment</b></td><td>Planning-first</td><td>Mid-market, SaaS and tech</td><td>4.6</td><td>UX and AI-first, ecosystem-agnostic</td><td><span class="badge bg-low">Light</span></td></tr>
+      <tr><td><b>Planful</b></td><td>Planning-first</td><td>Mid-market finance</td><td>In MQ</td><td>Continuous planning, ease of use</td><td><span class="badge bg-med">Moderate</span></td></tr>
+      <tr><td><b>Vena</b></td><td>Planning-first</td><td>Mid-market, Microsoft shops</td><td>4.5</td><td>Excel-native, governed</td><td><span class="badge bg-low">Light to moderate</span></td></tr>
+      <tr><td><b>Prophix</b></td><td>Planning-first</td><td>Mid-market</td><td>4.4</td><td>Unified mid-market CPM</td><td><span class="badge bg-med">Moderate</span></td></tr>
+      <tr><td><b>Oracle EPM</b></td><td>ERP incumbent</td><td>Oracle-stack enterprise</td><td>Leader</td><td>Full suite, ERP gravity</td><td><span class="badge bg-high">Strong, in-stack</span></td></tr>
+      <tr><td><b>SAP</b></td><td>ERP incumbent</td><td>SAP-stack enterprise</td><td>4.2</td><td>Native to SAP data</td><td><span class="badge bg-high">Strong, in-stack</span></td></tr>
+      <tr><td><b>Workday Adaptive</b></td><td>ERP incumbent</td><td>Workday-stack, mid to enterprise</td><td>4.3</td><td>Planning inside Workday</td><td><span class="badge bg-low">Light</span></td></tr>
+    </tbody>
+  </table></div>
+
+  <h3 class="sub">The ten, in full</h3>
+  <p class="small">Every profile visible, no toggles. G2 and Capterra scores are a point-in-time pull and drift over time. Ownership and funding are context inside each profile, not arguments.</p>
+
+  <div class="prof ind"><div class="phead"><h4>OneStream</h4><span class="camp">Independent unified platform, the closest head-to-head</span><span class="badge bg-high" style="margin-left:auto">G2 4.6</span></div>
+    <dl class="dl">
+      <dt>Founded / HQ</dt><dd>2012, Birmingham, Michigan.</dd>
+      <dt>Ownership</dt><dd>IPO in 2024, then taken private again by Hg. Returned to private ownership after roughly 17 months public.</dd>
+      <dt>Positioning</dt><dd>The unified Digital Finance Cloud. One platform to unify financial and operational data across close, consolidation, planning, and reporting.</dd>
+      <dt>Primary hook</dt><dd>Replace fragmented point tools with a single, extensible platform finance owns.</dd>
+      <dt>Differentiators</dt><dd>Single platform for consolidation, planning, and reporting; finance owns changes without IT; an extensible marketplace of finance apps; speed of consolidation.</dd>
+      <dt>Audience</dt><dd>Enterprise finance, multi-entity groups. Reviews skew about 67 percent enterprise.</dd>
+      <dt>Proof</dt><dd>Gartner Financial Planning Leader; strong close and consolidation reputation; large enterprise install base.</dd>
+      <dt>Limitations</dt><dd>Proprietary modeling environment has a learning curve; deployments align with a full close transformation, so time to value is not fast.</dd>
+    </dl>
+    <div class="take"><b>Beat it on:</b> regulatory and statutory reporting depth and the Wolters Kluwer content pedigree. The platform story itself is a tie, so do not fight there.</div>
+  </div>
+
+  <div class="prof plan"><div class="phead"><h4>Anaplan</h4><span class="camp">Planning-first enterprise leader</span><span class="badge bg-high" style="margin-left:auto">G2 4.6</span></div>
+    <dl class="dl">
+      <dt>Founded / HQ</dt><dd>2006, now Miami (was San Francisco).</dd>
+      <dt>Ownership</dt><dd>Acquired by Thoma Bravo in 2022, private. Over 2,000 customers. Added financial consolidation in 2024 via the Fluence acquisition.</dd>
+      <dt>Positioning</dt><dd>The AI-driven connected planning and scenario platform, built on its Hyperblock engine.</dd>
+      <dt>Primary hook</dt><dd>Connect strategic, financial, and operational plans so a change in one assumption flows everywhere.</dd>
+      <dt>Differentiators</dt><dd>Connected planning across functions; flexible modeling and scenario analysis; scalable calculation engine; agentic AI.</dd>
+      <dt>Audience</dt><dd>Large enterprises with cross-functional planning needs. The largest review base in the category.</dd>
+      <dt>Proof</dt><dd>A 9-time Gartner Financial Planning Leader; strong modeling reputation.</dd>
+      <dt>Limitations</dt><dd>Planning-first heritage; statutory close and consolidation are newer and lighter; pricing and model complexity are common cautions.</dd>
+    </dl>
+    <div class="take"><b>Beat it on:</b> statutory close, consolidation, and regulatory reporting, exactly where planning-first heritage stops. Do not fight on planning agility.</div>
+  </div>
+
+  <div class="prof plan"><div class="phead"><h4>Pigment</h4><span class="camp">Modern challenger, UX and AI first</span><span class="badge bg-high" style="margin-left:auto">G2 4.6</span></div>
+    <dl class="dl">
+      <dt>Founded / HQ</dt><dd>2019, Paris.</dd>
+      <dt>Ownership</dt><dd>Venture-backed across five rounds. Customers include Figma and Gong.</dd>
+      <dt>Positioning</dt><dd>The AI-first business planning platform, a modern alternative to legacy FP&amp;A tools.</dd>
+      <dt>Primary hook</dt><dd>A planning tool finance teams actually want to log into, with fast setup and no ecosystem lock-in.</dd>
+      <dt>Differentiators</dt><dd>Best-in-class interface and adoption; SaaS-native templates (ARR, cohort, churn); 30-plus native connectors; AI-first roadmap.</dd>
+      <dt>Audience</dt><dd>Mid-market and high-growth, strong in tech and SaaS. About 74 percent mid-market.</dd>
+      <dt>Proof</dt><dd>Support and product-direction scores near the top of the category; a 2-time Gartner Visionary.</dd>
+      <dt>Limitations</dt><dd>Younger platform; lighter on statutory consolidation and regulatory reporting; enterprise multi-entity depth still maturing.</dd>
+    </dl>
+    <div class="take"><b>Beat it on:</b> regulated, multi-entity complexity a SaaS-native planning tool is not built to carry. Do not fight on UX, that is their home.</div>
+  </div>
+
+  <div class="prof ind"><div class="phead"><h4>Board International</h4><span class="camp">Independent unified platform, the European twin</span><span class="badge" style="margin-left:auto">Gartner Leader</span></div>
+    <dl class="dl">
+      <dt>Founded / HQ</dt><dd>1994, Chiasso, Switzerland and Italy.</dd>
+      <dt>Ownership</dt><dd>Majority owned by Nordic Capital; founders and management remain shareholders. Over 3,000 customers in 100-plus countries.</dd>
+      <dt>Positioning</dt><dd>The unified Intelligent Planning platform combining business intelligence, corporate performance management, and predictive analytics.</dd>
+      <dt>Primary hook</dt><dd>A single platform for a complete, accurate view of the business.</dd>
+      <dt>Differentiators</dt><dd>Unified BI plus CPM plus predictive; a no-code toolkit; integrated enterprise planning; European enterprise heritage.</dd>
+      <dt>Audience</dt><dd>Mid-to-large enterprises globally, strong in EMEA.</dd>
+      <dt>Proof</dt><dd>Gartner Financial Planning Leader; G2 Leader in both business intelligence and CPM.</dd>
+      <dt>Limitations</dt><dd>BI-and-planning heritage means statutory and regulatory depth is not the headline; less North America mindshare than the US incumbents.</dd>
+    </dl>
+    <div class="take"><b>Beat it on:</b> regulatory depth (IFRS 17, Solvency II) and the Wolters Kluwer backing, where Board leans business intelligence and planning. The closest philosophical twin.</div>
+  </div>
+
+  <div class="prof erp"><div class="phead"><h4>Oracle EPM</h4><span class="camp">ERP-gravity incumbent</span><span class="badge" style="margin-left:auto">Gartner Leader</span></div>
+    <dl class="dl">
+      <dt>Ownership</dt><dd>Public; one of the largest enterprise software vendors in the world.</dd>
+      <dt>Positioning</dt><dd>Fusion Cloud EPM: a full suite spanning planning, close (FCCS), tax, and narrative reporting, integrated with Oracle Cloud.</dd>
+      <dt>Primary hook</dt><dd>One connected cloud across ERP, EPM, HR, and supply chain for organizations standardizing on Oracle.</dd>
+      <dt>Differentiators</dt><dd>Full EPM suite breadth; AI across the Fusion layer; enterprise-grade consolidation; Smart View Excel integration.</dd>
+      <dt>Audience</dt><dd>Large enterprises, strongest where Oracle Cloud ERP is the system of record.</dd>
+      <dt>Proof</dt><dd>Gartner Financial Planning Leader; deep enterprise consolidation references.</dd>
+      <dt>Limitations</dt><dd>Complex, costly implementation; value concentrates on the Oracle stack; usability and hidden module costs are recurring complaints.</dd>
+    </dl>
+    <div class="take"><b>Beat it on:</b> being purpose-built for finance and ERP-agnostic, with no need to marry the wider Oracle estate.</div>
+  </div>
+
+  <div class="prof erp"><div class="phead"><h4>SAP</h4><span class="camp">ERP-gravity incumbent, and the migration wave</span><span class="badge bg-med" style="margin-left:auto">G2 4.2</span></div>
+    <dl class="dl">
+      <dt>Ownership</dt><dd>Public; the dominant enterprise ERP vendor across much of the target base.</dd>
+      <dt>Positioning</dt><dd>SAP Analytics Cloud (business intelligence, planning, predictive in one) plus Group Reporting and S/4HANA for consolidation.</dd>
+      <dt>Primary hook</dt><dd>Native planning and reporting for organizations running on SAP data infrastructure.</dd>
+      <dt>Differentiators</dt><dd>Deep integration with SAP data and S/4HANA; business intelligence, planning, and predictive in one; embedded in the SAP ecosystem.</dd>
+      <dt>Audience</dt><dd>Large SAP-run enterprises.</dd>
+      <dt>Proof</dt><dd>Gartner Financial Planning Leader; SAP Analytics Cloud rated about 4.2 across a large review base.</dd>
+      <dt>Limitations</dt><dd>Best value only inside the SAP stack; the SAP BPC end-of-life migration is forcing customers to choose between deeper lock-in and an independent platform.</dd>
+    </dl>
+    <div class="take"><b>Beat it on:</b> the neutral off-ramp. Keep the SAP data, gain a purpose-built finance platform, avoid deeper lock-in. This is a lane, not just a rivalry.</div>
+  </div>
+
+  <div class="prof erp"><div class="phead"><h4>Workday Adaptive Planning</h4><span class="camp">ERP-gravity incumbent, HR and finance suite</span><span class="badge bg-med" style="margin-left:auto">G2 4.3</span></div>
+    <dl class="dl">
+      <dt>Ownership</dt><dd>Part of Workday (public). Adaptive Insights was acquired in 2018.</dd>
+      <dt>Positioning</dt><dd>AI-powered planning, forecasting, and reporting, at its best inside Workday.</dd>
+      <dt>Primary hook</dt><dd>Decision intelligence for finance and business leaders on the Workday platform.</dd>
+      <dt>Differentiators</dt><dd>User-friendly and fast to deploy; driver-based forecasting; strong data import; tight Workday integration.</dd>
+      <dt>Audience</dt><dd>Mid-market to enterprise, strongest where Workday is in place. About 58 percent mid-market.</dd>
+      <dt>Proof</dt><dd>Gartner Financial Planning Leader; praised for UX and collaboration.</dd>
+      <dt>Limitations</dt><dd>The core reason to choose it is the Workday integration; off-Workday you pay for an advantage you are not using. Planning-first, lighter statutory close.</dd>
+    </dl>
+    <div class="take"><b>Beat it on:</b> statutory close and regulatory reporting a planning-first HR-suite tool does not match.</div>
+  </div>
+
+  <div class="prof plan"><div class="phead"><h4>Vena Solutions</h4><span class="camp">Mid-market, Microsoft-native</span><span class="badge bg-high" style="margin-left:auto">G2 4.5</span></div>
+    <dl class="dl">
+      <dt>Founded / HQ</dt><dd>Toronto, Canada.</dd>
+      <dt>Ownership</dt><dd>Majority investment from Vista Equity Partners. Acquired Acterys in 2025.</dd>
+      <dt>Positioning</dt><dd>The Complete Planning platform that is Microsoft-native, using the familiarity of Excel with enterprise governance.</dd>
+      <dt>Primary hook</dt><dd>Plan in Excel, governed and automated, without leaving the tools finance already uses.</dd>
+      <dt>Differentiators</dt><dd>Native Excel interface; the Microsoft ecosystem (Teams, Power BI); governance on top of Excel; Vena Copilot AI.</dd>
+      <dt>Audience</dt><dd>Mid-market finance and operations. About 61 percent mid-market.</dd>
+      <dt>Proof</dt><dd>Consistently praised for Excel familiarity and ease of use.</dd>
+      <dt>Limitations</dt><dd>The Excel foundation that wins mid-market becomes a ceiling for the largest, most complex multi-entity statutory environments.</dd>
+    </dl>
+    <div class="take"><b>Not a regulated-enterprise rival.</b> Naming it sharpens where CCH Tagetik should not compete, on price or Excel comfort.</div>
+  </div>
+
+  <div class="prof plan"><div class="phead"><h4>Prophix</h4><span class="camp">Mid-market unified CPM, same owner as OneStream</span><span class="badge bg-med" style="margin-left:auto">G2 4.4</span></div>
+    <dl class="dl">
+      <dt>Founded / HQ</dt><dd>Mississauga, Canada.</dd>
+      <dt>Ownership</dt><dd>Majority owned by Hg, the same firm that owns OneStream. Over 2,500 customers. Acquired Sigma Conso and AllStrategy.</dd>
+      <dt>Positioning</dt><dd>Prophix One, a unified CPM platform for mid-sized companies: plan, budget, consolidate, report, close.</dd>
+      <dt>Primary hook</dt><dd>A complete, approachable CPM platform that flexes to mid-market realities, cloud or on-premise.</dd>
+      <dt>Differentiators</dt><dd>Unified mid-market CPM; strong close and consolidation for its tier; ease of use; responsive support.</dd>
+      <dt>Audience</dt><dd>Mid-sized organizations. About 56 percent mid-market.</dd>
+      <dt>Proof</dt><dd>Praised for close-process efficiency and onboarding new entities; dashboards a common gripe (users export to Excel).</dd>
+      <dt>Limitations</dt><dd>Built for mid-market scale; not designed to match enterprise multi-entity, multi-standard complexity.</dd>
+    </dl>
+    <div class="take"><b>Not an enterprise threat.</b> Worth watching because Hg now owns both Prophix and OneStream, a consolidating portfolio across mid-market and enterprise.</div>
+  </div>
+
+  <div class="prof plan"><div class="phead"><h4>Planful</h4><span class="camp">Mid-market FP&amp;A and close</span><span class="badge" style="margin-left:auto">In the MQ</span></div>
+    <dl class="dl">
+      <dt>Ownership</dt><dd>Formerly Host Analytics, rebranded 2020. Backed by Vector Capital.</dd>
+      <dt>Positioning</dt><dd>Continuous planning for the Office of the CFO: budgeting, forecasting, close, and reporting in one cloud platform.</dd>
+      <dt>Primary hook</dt><dd>Faster, more frequent planning and close cycles without heavy IT lift.</dd>
+      <dt>Differentiators</dt><dd>Ease of use and quick time to value; dynamic reporting; structured planning and close cycles; predictive features.</dd>
+      <dt>Audience</dt><dd>Mid-market finance teams, below the enterprise heavyweights.</dd>
+      <dt>Proof</dt><dd>In the 2025 Gartner Financial Planning Magic Quadrant; solid mid-market sentiment for usability and reporting.</dd>
+      <dt>Limitations</dt><dd>Mid-market scope; not built for the largest multi-entity, multi-standard statutory environments.</dd>
+    </dl>
+    <div class="take"><b>Not a regulated-enterprise rival.</b> Clarifies where not to chase small, price-led deals.</div>
+  </div>
+
+  <figure style="margin-top:26px"><figcaption style="margin:0 0 8px">Messaging saturation. The longer the bar, the more crowded the claim. The two longest are pure table stakes now.</figcaption>
+  <div class="scroll"><svg viewBox="0 0 720 260" role="img" style="min-width:600px"><g font-family="DM Sans" font-size="13">
+    <text x="10" y="30" fill="var(--soft)">AI-powered finance</text><rect x="240" y="18" width="440" height="18" rx="4" fill="var(--barclay)"/>
+    <text x="10" y="70" fill="var(--soft)">Unified platform, no silos</text><rect x="240" y="58" width="400" height="18" rx="4" fill="var(--barclay)"/>
+    <text x="10" y="110" fill="var(--soft)">Continuous, real-time planning</text><rect x="240" y="98" width="300" height="18" rx="4" fill="var(--barblue)"/>
+    <text x="10" y="150" fill="var(--soft)">Goodbye spreadsheets</text><rect x="240" y="138" width="240" height="18" rx="4" fill="var(--barblue)"/>
+    <text x="10" y="190" fill="var(--soft)">Connected finance and ops</text><rect x="240" y="178" width="200" height="18" rx="4" fill="var(--barnavy)"/>
+    <text x="10" y="230" fill="var(--canopy-text)" font-weight="700">Compliance-grade depth</text><rect x="240" y="218" width="60" height="18" rx="4" fill="var(--barcanopy)"/>
+    <text x="312" y="231" fill="var(--canopy-text)" font-family="JetBrains Mono" font-size="11">open</text>
+  </g></svg></div></figure>
+
+  <h3 class="sub">Four lanes you can own</h3>
+  <p class="lead">Each rests on what CCH Tagetik already ships, names the buyer it serves, and cites the proof that makes it credible. None of them depend on hiring us.</p>
+  <div class="grid g2" style="margin-top:14px">
+    <div class="card" style="border-left:4px solid var(--barcanopy)"><h4>1. Compliance-grade reporting as the headline</h4><p>The field competes on planning agility and AI. Almost nobody leads with statutory and regulatory depth as the reason to buy, and it is where deals are actually won.</p><p class="small"><b>Buyer:</b> group controller, head of statutory reporting, head of tax, ESG lead.</p><div class="evi"><b>Evidence:</b> the regulatory pillar (IFRS 17, Solvency II, EBA), a 3-time Gartner Close and Consolidation Leader, BNP Paribas and Generali logos.</div><p class="small"><b>Pain solved:</b> the controller personally accountable for a defensible statutory close and audit trail, done treating compliance as a bolt-on.</p><p class="small"><b>Targeting implication:</b> the Group Controller hero segment. Warm-retarget finance seniority across insurance, banking, and manufacturing with the compliance message.</p></div>
+    <div class="card" style="border-left:4px solid var(--barcanopy)"><h4>2. The neutral platform for multi-ERP groups</h4><p>The ERP incumbents win on gravity. Nobody claims the finance platform for the acquisitive group that runs several ERPs and refuses to marry one megavendor.</p><p class="small"><b>Buyer:</b> group CFO or controller of a heterogeneous-ERP organization.</p><div class="evi"><b>Evidence:</b> ERP-agnostic architecture with deep SAP HANA integration; Vinci, Pernod Ricard, SNCF references.</div><p class="small"><b>Pain solved:</b> the group that grew by acquisition and now runs several ERPs, forced to choose between messy consolidation and marrying one megavendor.</p><p class="small"><b>Targeting implication:</b> ABM list of heterogeneous-ERP accounts with a recent M&amp;A signal. Reach the group CFO and controller.</p></div>
+    <div class="card" style="border-left:4px solid var(--barcanopy)"><h4>3. The SAP BPC off-ramp that is not deeper SAP</h4><p>SAP BPC is being sunset. SAP wants those accounts on its own stack. No independent vendor loudly owns the neutral exit.</p><p class="small"><b>Buyer:</b> finance and technology leaders on SAP BPC with a migration timeline.</p><div class="evi"><b>Evidence:</b> your page already leads with moving away from SAP BPC, and native SAP HANA integration makes the claim credible.</div><p class="small"><b>Pain solved:</b> the SAP BPC owner facing end of life who does not want the only safe path to be deeper SAP lock-in.</p><p class="small"><b>Targeting implication:</b> the BPC Refugee. SAP BPC technographic signal as an ABM list, plus retargeting of finance-systems titles.</p></div>
+    <div class="card" style="border-left:4px solid var(--barcanopy)"><h4>4. The deadline is the trigger</h4><p>Competitors sell timeless transformation. Almost nobody builds the motion around the dated, non-optional regulatory windows that force a decision now.</p><p class="small"><b>Buyer:</b> head of tax, ESG and sustainability reporting lead.</p><div class="evi"><b>Evidence:</b> Global Minimum Tax and ESG modules, plus the wider Wolters Kluwer regulatory-content library no software rival has.</div><p class="small"><b>Pain solved:</b> the tax or ESG lead with a dated, non-optional mandate and no appetite for a year-long transformation pitch.</p><p class="small"><b>Targeting implication:</b> the Mandate-Bound Reporter. Pillar Two, IFRS 17, and CSRD hiring and intent signals, activated on the regulatory calendar.</p></div>
+  </div>
+
+  <h3 class="sub">Recommended UVP statement</h3>
+  <div class="card" style="border-left:5px solid var(--barcanopy)">
+    <span class="pinflag">Recommended UVP</span>
+    <p class="lead" style="font-size:18px;color:var(--ink);max-width:80ch">For regulated, multi-entity enterprises that refuse to lock their finance function into a single ERP, CCH Tagetik is the one platform that makes compliance-grade close, consolidation, and regulatory reporting the foundation, not an afterthought, backed by the regulatory-content pedigree of Wolters Kluwer and a Gartner Leader track record in close and consolidation.</p>
+    <div class="why"><b>Why it wins:</b> it names the pain (compliance treated as the foundation, not a bolt-on), the buyer (regulated, multi-ERP groups), and the proof only CCH Tagetik holds (the Wolters Kluwer regulatory library plus the Gartner close-and-consolidation track record). No planning-first challenger or ERP incumbent can credibly say all three.</div>
+  </div>
+  <h3 class="sub">The positioning direction that follows</h3>
+  <div class="grid g2" style="margin-top:12px">
+    <div class="card"><h4>Lead with this</h4><p class="small">The finance platform that makes compliance-grade close, consolidation, and regulatory reporting the foundation, not an afterthought, for regulated, multi-entity enterprises that refuse to lock their finance function into a single ERP.</p><p class="small"><b>Ownable differentiators:</b> regulatory depth on one platform; ERP-agnostic and SAP-native at once; the Wolters Kluwer regulatory-content pedigree; a 3-time Gartner Close and Consolidation Leader.</p></div>
+    <div class="card"><h4>Dial back as the lead</h4><p class="small">Generic "unified platform" and "AI-powered finance" as the headline. Six rivals say the same words; the field arrived at them in the same eighteen months. Keep them as support, not the hook. "Continuous planning" as the primary promise is the planning-first cohort's home turf, not where you win.</p></div>
+  </div>
+
+  <div class="why" style="margin-top:18px"><b>Frontier note:</b> measurement, attribution, and reach are not on the lane list. Those are a growth direction to engineer, not a position CCH Tagetik already owns. All four lanes above rest on product depth you ship today.</div>
+</section>
+
+<section class="view" id="targeting">
+  <p class="kicker">Who we would keep in front of</p>
+  <h2 class="sec">Targeting</h2>
+  <p class="lead">The point of the retargeting framework is to spend only on the ICP-fit slice of your warm traffic. These are the segments that slice defines, shown as filters you can see and adjust rather than prose that blurs together. Sizes are estimates to confirm in Campaign Manager at build; only the company-page following is observed.</p>
+
+  <h3 class="sub">Hero segments</h3>
+  <div class="hcard pinned native">
+    <span class="pinflag">Pinned hero, launch now</span>
+    <h4>The Group Controller in a Regulated House <span class="htag native">warm and native</span></h4>
+    <p>Group financial controllers and heads of consolidation at large, regulated, multi-entity enterprises. The person who owns the statutory close and feels IFRS, Solvency II, and audit pressure directly. Reachable today by filtering your existing warm traffic, no third-party data required.</p>
+    <div class="fgroup"><span class="flabel">Titles</span><span class="ftags"><span class="tag sk">Group Controller</span><span class="tag sk">Head of Consolidation</span><span class="tag sk">Group Reporting</span><span class="tag sk">VP Finance</span></span></div>
+    <div class="fgroup"><span class="flabel">Seniority</span><span class="ftags"><span class="tag sk">Director</span><span class="tag sk">VP</span><span class="tag sk">CXO</span></span></div>
+    <div class="fgroup"><span class="flabel">Industries</span><span class="ftags"><span class="tag sk">Insurance</span><span class="tag sk">Banking</span><span class="tag sk">Manufacturing</span></span></div>
+    <div class="fgroup"><span class="flabel">Company size</span><span class="ftags"><span class="tag sk">1,001 to 10,001+</span></span></div>
+    <div class="hr"><b>Size</b><span>Inferred, confirm at build: roughly 90,000 to 160,000 as a cold universe; far tighter and cheaper as a retargeting layer on warm traffic.</span></div>
+    <div class="hr"><b>Why</b><span>The buyer of compliance-grade close. Reachable now by qualifying warm traffic, the launch-now play.</span></div>
+  </div>
+
+  <div class="hcard native" style="border-left-color:var(--blue)">
+    <h4>The BPC Refugee <span class="htag combo">warm plus technographic signal</span></h4>
+    <p>Finance and technology leaders at accounts running SAP BPC, a platform in wind-down. A finite, time-boxed pool on a forced decision. Sharpest when you overlay a technographic signal on the warm pool.</p>
+    <div class="fgroup"><span class="flabel">Titles</span><span class="ftags"><span class="tag tt">Head of Finance Systems</span><span class="tag tt">Financial Controller</span><span class="tag tt">FP&amp;A Director</span><span class="tag tt">IT Finance Lead</span></span></div>
+    <div class="fgroup"><span class="flabel">Signal</span><span class="ftags"><span class="tag ind">SAP BPC installed</span><span class="tag ind">migrating off BPC</span></span></div>
+    <div class="fgroup"><span class="flabel">Source</span><span class="ftags"><span class="tag ex">HG Insights</span><span class="tag ex">Enlyft</span><span class="tag ex">Clay</span><span class="tag ex">Matched Audience</span></span></div>
+    <div class="hr"><b>Why</b><span>Lane 3. The neutral off-ramp message lands hardest here. The clearest reason to add the signal layer.</span></div>
+  </div>
+
+  <div class="hcard native" style="border-left-color:var(--blue)">
+    <h4>The Mandate-Bound Reporter <span class="htag combo">warm plus hiring and intent</span></h4>
+    <p>Heads of tax and ESG reporting leads at enterprises facing a live regulatory deadline. The calendar below decides who is hot and when.</p>
+    <div class="fgroup"><span class="flabel">Titles</span><span class="ftags"><span class="tag tt">Head of Tax</span><span class="tag tt">Group Tax Director</span><span class="tag tt">Head of Sustainability</span><span class="tag tt">ESG Reporting Manager</span></span></div>
+    <div class="fgroup"><span class="flabel">Signal</span><span class="ftags"><span class="tag ind">Pillar Two hiring</span><span class="tag ind">IFRS 17 hiring</span><span class="tag ind">CSRD intent</span></span></div>
+    <div class="fgroup"><span class="flabel">Source</span><span class="ftags"><span class="tag ex">Trigify</span><span class="tag ex">Clay</span><span class="tag ex">Bombora</span></span></div>
+    <div class="hr"><b>Why</b><span>Lane 4. The deadline turns a someday project into a this-quarter mandate. Needs the signal layer to isolate.</span></div>
+  </div>
+
+  <h3 class="sub">The regulatory demand calendar</h3>
+  <p class="lead">The mandates decide when each mandate segment is hot, so the retargeting calendar follows the filing calendar. Current as of the EU Omnibus changes.</p>
+  <figure><div class="scroll"><svg viewBox="0 0 760 300" role="img" style="min-width:660px"><g font-family="DM Sans" font-size="12.5">
+    <line x1="60" y1="60" x2="720" y2="60" stroke="var(--line-strong)"/>
+    <text x="120" y="40" text-anchor="middle" fill="var(--muted)" font-family="JetBrains Mono" font-size="11">2025</text>
+    <text x="320" y="40" text-anchor="middle" fill="var(--canopy-text)" font-family="JetBrains Mono" font-size="11" font-weight="700">NOW &middot; 2026</text>
+    <text x="520" y="40" text-anchor="middle" fill="var(--muted)" font-family="JetBrains Mono" font-size="11">2027</text>
+    <text x="690" y="40" text-anchor="middle" fill="var(--muted)" font-family="JetBrains Mono" font-size="11">2028</text>
+    <line x1="320" y1="52" x2="320" y2="270" stroke="var(--barcanopy)" stroke-dasharray="3 4" opacity="0.5"/>
+    <rect x="260" y="80" width="180" height="34" rx="6" fill="var(--barclay)" opacity="0.9"/>
+    <text x="270" y="101" fill="#0A0A0C" font-weight="700" font-size="12">BEPS Pillar Two live</text>
+    <text x="60" y="101" fill="var(--soft)">Tax lead</text>
+    <rect x="60" y="130" width="660" height="34" rx="6" fill="var(--barmoss)" opacity="0.85"/>
+    <text x="70" y="151" fill="#0A0A0C" font-weight="700" font-size="12">IFRS 17: in force since 2023, ongoing for insurers</text>
+    <rect x="120" y="180" width="120" height="34" rx="6" fill="var(--barblue)" opacity="0.85"/>
+    <text x="130" y="201" fill="#0A0A0C" font-weight="700" font-size="11">CSRD Wave 1</text>
+    <rect x="500" y="180" width="210" height="34" rx="6" fill="var(--barblue)" opacity="0.55"/>
+    <text x="510" y="201" fill="var(--ink)" font-size="11.5">CSRD Wave 2 prep &rarr; FY2027</text>
+    <text x="60" y="201" fill="var(--soft)">ESG lead</text>
+    <text x="60" y="255" fill="var(--canopy-text)" font-family="JetBrains Mono" font-size="11" font-weight="700">ACTIVATE NOW:</text>
+    <text x="185" y="255" fill="var(--soft)" font-size="12">Pillar Two and IFRS 17 are live. CSRD is a 2026-2027 prep window after the Omnibus delay.</text>
+  </g></svg></div>
+  <figcaption>Pillar Two first returns are landing through 2026; IFRS 17 has been in force since 2023; CSRD Wave 2 shifted to FY2027 reporting under the EU Omnibus, so it is a prep-window play, not a hard near-term deadline.</figcaption></figure>
+
+  <h3 class="sub">Warm-first architecture</h3>
+  <p class="lead">The efficiency ladder. Your existing traffic sits at the cheap top of it; the framework simply qualifies and works it. Cold earns budget only after the warm tiers prove out.</p>
+  <div class="card" style="border-left:4px solid var(--barmoss)"><h4>Tier 1: Warm retargeting <span class="pill">the whole point</span></h4>
+    <div class="statusrow"><span class="sbadge s-run">Pool</span><span><b>All-source website visitors.</b> Everyone your organic and paid search bring in, filtered firmographically to ICP. The largest and cheapest qualified pool you have, and the one currently leaking.</span></div>
+    <div class="statusrow"><span class="sbadge s-run">Pool</span><span><b>Company-page engagers and followers.</b> About 34,000 on the main page (observed), more across regional pages. Filter by finance seniority and ICP industries.</span></div>
+    <div class="statusrow"><span class="sbadge s-run">Pool</span><span><b>Video viewers and event attendees.</b> Viewers at 50 percent-plus and inTouch and webinar attendees, uploaded as Matched Audiences.</span></div>
+    <div class="statusrow"><span class="sbadge s-run">Pool</span><span><b>CRM and community lists.</b> CRM contacts and the CCH Tagetik Insiders community, filtered to ICP.</span></div>
+    <p class="small" style="margin-top:12px">Filter every warm pool by finance seniority and ICP industry. Suppress existing customers, Wolters Kluwer employees, competitor employees, and alliance partners (EY, PwC, Finext).</p>
+  </div>
+
+  <h3 class="sub">Cold personas, if and when warm proves out</h3>
+  <p class="small">Persona A is the launch-now hero above, reachable warm today. Personas B and C are where cold or signal-led expansion goes next. Filters shown as tags for scanning.</p>
+
+  <div class="persona"><h4>Persona A: Group Controller / Head of Consolidation</h4><div class="why"><b>Lane 1</b>, the compliance-grade close buyer. Reachable warm today; the launch-now hero.</div>
+    <div class="fgroup"><span class="flabel">Titles</span><span class="ftags"><span class="tag tt">Group Financial Controller</span><span class="tag tt">Head of Consolidation</span><span class="tag tt">Group Reporting Manager</span><span class="tag tt">Director of Financial Reporting</span><span class="tag tt">VP Finance</span></span></div>
+    <div class="fgroup"><span class="flabel">Seniority</span><span class="ftags"><span class="tag sn">Director</span><span class="tag sn">VP</span><span class="tag sn">CXO</span></span></div>
+    <div class="fgroup"><span class="flabel">Industry</span><span class="ftags"><span class="tag ind">Insurance</span><span class="tag ind">Banking</span><span class="tag ind">Financial Services</span><span class="tag ind">Manufacturing</span><span class="tag ind">Consumer Goods</span></span></div>
+    <div class="fgroup"><span class="flabel">Company size</span><span class="ftags"><span class="tag sz">1,001-5,000</span><span class="tag sz">5,001-10,000</span><span class="tag sz">10,001+</span></span></div>
+    <div class="fgroup"><span class="flabel">Skills</span><span class="ftags"><span class="tag sn">Financial Consolidation</span><span class="tag sn">IFRS</span><span class="tag sn">Group Reporting</span><span class="tag sn">Statutory Reporting</span></span></div>
+    <div class="fgroup"><span class="flabel">Exclude</span><span class="ftags"><span class="tag ex">customers</span><span class="tag ex">employees</span><span class="tag ex">competitors</span><span class="tag ex">EY / PwC / Finext</span></span></div>
+    <div class="fgroup"><span class="flabel">Est. size</span><span class="ftags"><span class="tag">Inferred: 90,000 to 160,000 cold; tighter warm</span></span></div>
+  </div>
+
+  <div class="persona"><h4>Persona B: Head of Tax / Global Minimum Tax Lead</h4><div class="why"><b>Lane 4</b>, BEPS Pillar Two deadline. Pairs with the mandate signal for the combo hero.</div>
+    <div class="fgroup"><span class="flabel">Titles</span><span class="ftags"><span class="tag tt">Head of Tax</span><span class="tag tt">Group Tax Director</span><span class="tag tt">VP Tax</span><span class="tag tt">Director of Global Tax</span><span class="tag tt">Head of Tax Reporting</span></span></div>
+    <div class="fgroup"><span class="flabel">Seniority</span><span class="ftags"><span class="tag sn">Director</span><span class="tag sn">VP</span><span class="tag sn">CXO</span></span></div>
+    <div class="fgroup"><span class="flabel">Company size</span><span class="ftags"><span class="tag sz">5,001-10,000</span><span class="tag sz">10,001+</span></span></div>
+    <div class="fgroup"><span class="flabel">Skills</span><span class="ftags"><span class="tag sn">Corporate Tax</span><span class="tag sn">Transfer Pricing</span><span class="tag sn">Tax Reporting</span><span class="tag sn">BEPS</span></span></div>
+    <div class="fgroup"><span class="flabel">Est. size</span><span class="ftags"><span class="tag">Inferred: 25,000 to 45,000</span></span></div>
+  </div>
+
+  <div class="persona"><h4>Persona C: Head of ESG / Sustainability Reporting</h4><div class="why"><b>Lane 4</b>, CSRD mandate. Strong upsell to the ESG module.</div>
+    <div class="fgroup"><span class="flabel">Titles</span><span class="ftags"><span class="tag tt">Head of Sustainability</span><span class="tag tt">ESG Reporting Manager</span><span class="tag tt">Director of Sustainability</span><span class="tag tt">Head of Non-Financial Reporting</span></span></div>
+    <div class="fgroup"><span class="flabel">Seniority</span><span class="ftags"><span class="tag sn">Manager</span><span class="tag sn">Director</span><span class="tag sn">VP</span></span></div>
+    <div class="fgroup"><span class="flabel">Industry</span><span class="ftags"><span class="tag ind">CSRD-in-scope enterprises</span><span class="tag ind">European Union first</span></span></div>
+    <div class="fgroup"><span class="flabel">Skills</span><span class="ftags"><span class="tag sn">Sustainability Reporting</span><span class="tag sn">ESG</span><span class="tag sn">CSRD</span><span class="tag sn">GRI</span></span></div>
+    <div class="fgroup"><span class="flabel">Est. size</span><span class="ftags"><span class="tag">Inferred: 20,000 to 40,000; run in ABM if under 25,000</span></span></div>
+  </div>
+
+  <figure><figcaption style="margin:0 0 8px">Audience efficiency ladder. Warm converts cheapest; your existing traffic sits at the top of it.</figcaption>
+  <div class="scroll"><svg viewBox="0 0 720 235" role="img" style="min-width:600px"><g font-family="DM Sans" font-size="12.5">
+    <text x="10" y="34" fill="var(--soft)">Warm 1P retargeting</text><rect x="230" y="22" width="120" height="20" rx="4" fill="var(--barmoss)"/><text x="360" y="37" fill="var(--muted)" font-family="JetBrains Mono" font-size="11">$75 to 150 CPL</text>
+    <text x="10" y="74" fill="var(--soft)">Warm content engagers</text><rect x="230" y="62" width="180" height="20" rx="4" fill="var(--barmoss)" opacity="0.8"/><text x="420" y="77" fill="var(--muted)" font-family="JetBrains Mono" font-size="11">$120 to 250</text>
+    <text x="10" y="114" fill="var(--soft)">Fit and signal ABM</text><rect x="230" y="102" width="290" height="20" rx="4" fill="var(--barblue)"/><text x="530" y="117" fill="var(--muted)" font-family="JetBrains Mono" font-size="11">$250 to 400</text>
+    <text x="10" y="154" fill="var(--soft)">Selective cold</text><rect x="230" y="142" width="420" height="20" rx="4" fill="var(--barclay)"/><text x="660" y="157" fill="var(--muted)" font-family="JetBrains Mono" font-size="11">$300+</text>
+    <text x="10" y="200" fill="var(--muted)" font-size="11.5">The framework works the top two tiers first: the warm traffic you already pay to generate.</text>
+  </g></svg></div>
+  <figcaption>CPL bands from a 200-plus account B2B benchmark set. Indicative, not a forecast for this account.</figcaption></figure>
+  <div class="why"><b>Budget shape:</b> default 60 percent warm, 25 percent ABM, 15 percent cold test. For this motion, weight the warm retargeting layer first since the traffic already exists, then fund ABM as the fit-and-signal lists prove out. Enterprise ACV recovers media cost, so aim at the enterprise tier rather than diluting audiences to chase reach.</div>
+
+  <h3 class="sub">The signal layer</h3>
+  <p class="lead">What sharpens the two combo segments and powers persona expansion inside engaged accounts. Ranked by value to the white space.</p>
+  <div class="scroll"><table>
+    <thead><tr><th>Signal</th><th>What it indicates</th><th>Source</th></tr></thead>
+    <tbody>
+      <tr><td><b>SAP BPC installed</b> (technographic)</td><td>The finite migration pool. Highest-value signal, powers the BPC Refugee and Lane 3.</td><td>HG Insights, Enlyft, Clay</td></tr>
+      <tr><td><b>SAP HANA / S4HANA present</b></td><td>Integration fit and an SAP-friendly-but-neutral pitch. Flags migration windows reopening tool selection.</td><td>HG Insights, Clay</td></tr>
+      <tr><td><b>Hiring: Pillar Two, IFRS 17, CSRD</b></td><td>Active investment in a specific mandate. Powers Lane 4 and the Mandate-Bound Reporter.</td><td>Trigify, Clay, LinkedIn Jobs</td></tr>
+      <tr><td><b>Hiring: consolidation and group reporting</b></td><td>A close and consolidation project underway. Powers Lane 1.</td><td>Trigify, Clay</td></tr>
+      <tr><td><b>Intent surge (topic)</b></td><td>Researching consolidation software, CPM, IFRS 17, Pillar Two, or competitor names. Fuels conquest and warm-up.</td><td>Bombora, 6sense, G2</td></tr>
+      <tr><td><b>Recent acquisition or M&amp;A</b></td><td>A spike in multi-entity complexity and a fresh consolidation need. Powers Lane 2.</td><td>Clay, news and funding feeds</td></tr>
+      <tr><td><b>Regulatory-in-scope lists</b></td><td>CSRD-in-scope EU large companies, IFRS 17 insurers, Pillar Two groups above threshold. Deterministic fit.</td><td>Public registers, Clay</td></tr>
+      <tr><td><b>Event and community concentration</b></td><td>Finance transformation, CFO, IFRS, and ESG event attendees, plus the CCH Tagetik community.</td><td>Event lists, Matched Audience</td></tr>
+    </tbody>
+  </table></div>
+  <div class="why" style="margin-top:14px"><b>Workflow:</b> compose the top three signals (SAP BPC installed, mandate hiring, intent surge) into one scored account list in Clay, upload as a LinkedIn Matched Audience, and surface the same list to sales as hidden pipeline. One list powers both combos and the outreach motion at once.</div>
+
+  <h3 class="sub">Search traffic and the capture map</h3>
+  <p class="lead">Your paid search already brings this traffic in; the retargeting framework is what catches and converts it. These are the terms driving warm visitors into the pool, plus the conquest and brand terms worth owning outright. Verify volumes in Keyword Planner before shifting weight.</p>
+  <div class="scroll"><table>
+    <thead><tr><th>Keyword theme</th><th>Intent</th><th>Role</th></tr></thead>
+    <tbody>
+      <tr><td>financial consolidation software, consolidation and close software</td><td><span class="badge bg-high">High</span></td><td>Core category, white-space aligned. Verify volume.</td></tr>
+      <tr><td>CPM software, EPM software, corporate performance management software</td><td><span class="badge bg-high">High</span></td><td>Category. Broader, more competition.</td></tr>
+      <tr><td>SAP BPC replacement, SAP BPC alternative, SAP BPC migration</td><td><span class="badge bg-high">High</span></td><td>Lane 3. Cheap, high-intent, own it outright.</td></tr>
+      <tr><td>IFRS 17 software, IFRS 17 reporting solution</td><td><span class="badge bg-high">High</span></td><td>Lane 4. Thin but high-intent, insurance-specific.</td></tr>
+      <tr><td>Pillar Two software, global minimum tax software, BEPS Pillar Two solution</td><td><span class="badge bg-high">High</span></td><td>Lane 4. Deadline-driven, low competition, own it.</td></tr>
+      <tr><td>CSRD reporting software, ESG reporting software for finance</td><td><span class="badge bg-high">High</span></td><td>Lane 4. Mandate-driven capture.</td></tr>
+      <tr><td>OneStream alternative, Anaplan alternative, Oracle EPM alternative</td><td><span class="badge bg-high">High</span></td><td>Conquest on distinctive brand terms only.</td></tr>
+      <tr><td>CCH Tagetik, Tagetik pricing, Tagetik reviews</td><td><span class="badge bg-high">High</span></td><td>Brand defense. Protect owned terms.</td></tr>
+      <tr><td>financial close automation, faster financial close</td><td><span class="badge bg-med">Medium</span></td><td>Problem-aware. Warm-up and retargeting fuel.</td></tr>
+      <tr><td>statutory consolidation, multi-entity consolidation</td><td><span class="badge bg-med">Medium</span></td><td>Lane 1 and Lane 2 problem terms.</td></tr>
+      <tr><td>extended planning and analysis, xP&amp;A software</td><td><span class="badge bg-med">Medium</span></td><td>Planning-adjacent; secondary to the close story.</td></tr>
+      <tr><td>disclosure management software</td><td><span class="badge bg-med">Medium</span></td><td>Reporting-adjacent, regulated buyers.</td></tr>
+      <tr><td>what is corporate performance management, Pillar Two explained</td><td><span class="badge bg-low">Low</span></td><td>Content only, not conversion. Feed retargeting.</td></tr>
+    </tbody>
+  </table></div>
+  <div class="why" style="margin-top:14px"><b>Every one of these clicks should feed the retargeting pool,</b> filtered to ICP. Start weight on five to six highest-intent, white-space-aligned terms (consolidation software, SAP BPC replacement, IFRS 17, Pillar Two, CSRD, plus brand defense). Negatives: careers, salary, training, certification, course, free, and support or login terms.</div>
+</section>
+
+<section class="view" id="ecosystem">
+  <p class="kicker">What is running, verified</p>
+  <h2 class="sec">Ecosystem</h2>
+  <p class="lead">Your channel footprint. The top of the funnel is strong: massive organic, a substantial paid search program, and a large following all bring the right companies to the site. The open layer is what qualifies and converts that traffic. Ad libraries show creatives and presence, not spend; no spend figures are stated or implied.</p>
+
+  <div class="grid g3" style="margin-top:16px">
+    <div class="card" style="border-top:3px solid var(--barmoss)"><h4>Organic and content</h4><p><b>Running well, at scale.</b> Deep insights hub, analyst program, events, glossary, and SEO authority under wolterskluwer.com bring large volumes of in-market finance traffic.</p></div>
+    <div class="card" style="border-top:3px solid var(--barmoss)"><h4>Paid search</h4><p><b>Running, substantial.</b> A heavy paid search program runs to the CCH Tagetik pages under the Wolters Kluwer accounts, capturing in-market demand across the category and regulatory terms.</p></div>
+    <div class="card" style="border-top:3px solid var(--barclay)"><h4>LinkedIn retargeting</h4><p><b>The open layer.</b> A large following and an active page, but the warm traffic all that spend generates is not being firmographically qualified and re-engaged. This is the gap.</p></div>
+  </div>
+
+  <figure style="margin-top:24px"><figcaption style="margin:0 0 8px">The retargeting gap. Traffic arrives in volume from every source; the layer that filters it to ICP and keeps converting it is the opening.</figcaption>
+  <div class="scroll"><svg viewBox="0 0 720 250" role="img" style="min-width:620px"><g font-family="DM Sans" font-size="12.5">
+    <text x="80" y="30" text-anchor="middle" fill="var(--moss-text)" font-family="JetBrains Mono" font-size="11" font-weight="700">RUNNING WELL</text>
+    <rect x="20" y="45" width="120" height="30" rx="6" fill="var(--barmoss)" opacity="0.85"/><text x="80" y="65" text-anchor="middle" fill="#0A0A0C" font-size="12">Organic</text>
+    <rect x="20" y="85" width="120" height="30" rx="6" fill="var(--barmoss)" opacity="0.85"/><text x="80" y="105" text-anchor="middle" fill="#0A0A0C" font-size="12">Paid search</text>
+    <rect x="20" y="125" width="120" height="30" rx="6" fill="var(--barmoss)" opacity="0.85"/><text x="80" y="145" text-anchor="middle" fill="#0A0A0C" font-size="12">Following</text>
+    <path d="M140 60 C 220 60, 220 150, 300 150" fill="none" stroke="var(--line-strong)" stroke-width="1.5"/>
+    <path d="M140 100 L 300 150" fill="none" stroke="var(--line-strong)" stroke-width="1.5"/>
+    <path d="M140 140 C 220 140, 220 150, 300 150" fill="none" stroke="var(--line-strong)" stroke-width="1.5"/>
+    <rect x="300" y="120" width="150" height="60" rx="10" fill="var(--barclay)" opacity="0.14" stroke="var(--clay)" stroke-dasharray="5 4"/>
+    <text x="375" y="145" text-anchor="middle" fill="var(--clay-text)" font-family="Archivo Black" font-size="12">ICP filter</text>
+    <text x="375" y="165" text-anchor="middle" fill="var(--clay-text)" font-size="11">the open layer</text>
+    <path d="M450 150 L 560 150" fill="none" stroke="var(--barcanopy)" stroke-width="2"/>
+    <rect x="560" y="120" width="140" height="60" rx="10" fill="var(--barcanopy)" opacity="0.12" stroke="var(--canopy)"/>
+    <text x="630" y="145" text-anchor="middle" fill="var(--canopy-text)" font-family="Archivo Black" font-size="12">Converted</text>
+    <text x="630" y="165" text-anchor="middle" fill="var(--soft)" font-size="11">ICP-fit warm buyers</text>
+    <text x="375" y="215" text-anchor="middle" fill="var(--muted)" font-size="11.5">Today most of this warm traffic passes through unqualified. The filter is what the framework adds.</text>
+  </g></svg></div></figure>
+
+  <h3 class="sub">Full channel footprint</h3>
+  <div class="scroll"><table>
+    <thead><tr><th>Area</th><th>What is visible</th></tr></thead>
+    <tbody>
+      <tr><td><b>Site and tech</b></td><td>Consent management present (gates tags pre-consent). A dedicated landing-page host and a content library indicate marketing automation and a content operation behind consent. Insight Tag, analytics, and CRM or automation platform not directly observable due to consent gating.</td></tr>
+      <tr><td><b>Paid search</b></td><td>A substantial program running to the CCH Tagetik pages under the Wolters Kluwer accounts, across category and regulatory terms.</td></tr>
+      <tr><td><b>Paid social</b></td><td>LinkedIn active and heavy (content-led, gated assets, partner co-marketing). Meta not running.</td></tr>
+      <tr><td><b>Organic and SEO</b></td><td>Strong. Large domain authority under wolterskluwer.com, deep insights hub (Future Ready CFO), analyst reports, glossary, webinars.</td></tr>
+      <tr><td><b>LinkedIn organic</b></td><td>CCH Tagetik company page about 34,000 followers plus regional pages, active posting including SAP BPC and Extended Planning messaging.</td></tr>
+      <tr><td><b>Email and nurture</b></td><td>Landing-page and gated-asset infrastructure present; marketing-automation platform likely but not confirmed.</td></tr>
+      <tr><td><b>Events and community</b></td><td>Global inTouch event series, roadshows, on-demand webinars; a customer community and the CCH Tagetik Insiders advocacy program.</td></tr>
+      <tr><td><b>Proof and analyst</b></td><td>Very strong. A 5-time Gartner Financial Planning Leader, 3-time Financial Close and Consolidation Leader, named enterprise logos, ISO certifications.</td></tr>
+      <tr><td><b>Sales motion</b></td><td>Enterprise, demo-request and quote-based, no self-serve. Partner-led implementation through EY, PwC, Finext, and CREATE.</td></tr>
+    </tbody>
+  </table></div>
+
+  <h3 class="sub">Funnel coverage</h3>
+  <div class="card">
+    <div class="statusrow"><span class="sbadge s-run">Running well</span><span><b>Create</b> &middot; make demand exist. Content, analyst, events, and organic at scale. It is what fills the warm pool.</span></div>
+    <div class="statusrow"><span class="sbadge s-run">Running</span><span><b>Capture</b> &middot; harvest in-market demand. A substantial paid search program already runs. It brings warm traffic the retargeting layer should be catching.</span></div>
+    <div class="statusrow"><span class="sbadge s-build">To build</span><span><b>Connect</b> &middot; qualify and convert. The segmented LinkedIn retargeting framework that filters all-source traffic to ICP and keeps converting it. The entry motion.</span></div>
+    <div class="statusrow"><span class="sbadge s-later">Not yet needed</span><span><b>Extend</b> &middot; scale against a qualified pool. Meta and programmatic wait until the retargeting framework has built and proven a qualified pool.</span></div>
+    <div class="statusrow"><span class="sbadge s-run">Running</span><span><b>Activate</b> &middot; turn signal into conversations. Strong nurture and partner or sales motion; layer signal-triggered outreach on accounts leaning in.</span></div>
+    <div class="statusrow"><span class="sbadge s-later">Unknown</span><span><b>Intelligence</b> &middot; the data layer. Where the signal stack and CRM-connected measurement would sit. Confirm current tooling in week one.</span></div>
+  </div>
+
+  <h3 class="sub">The growth system board</h3>
+  <div class="grid g2" style="margin-top:14px">
+    <div class="card"><h4>Create <span class="pill">Tagetik</span></h4>
+      <div class="statusrow"><span class="sbadge s-run">Running</span><span>Content, analyst, events, organic at scale</span></div>
+      <div class="statusrow"><span class="sbadge s-build">Build</span><span>Every asset feeds a retargeting pool</span></div></div>
+    <div class="card"><h4>Capture <span class="pill">Tagetik</span></h4>
+      <div class="statusrow"><span class="sbadge s-run">Running</span><span>Paid search across category and regulatory terms</span></div>
+      <div class="statusrow"><span class="sbadge s-build">Build</span><span>Every click feeds the retargeting pool</span></div></div>
+    <div class="card"><h4>Connect <span class="pill">IMP</span></h4>
+      <div class="statusrow"><span class="sbadge s-start">Start</span><span>Segmented, ICP-filtered LinkedIn retargeting framework</span></div>
+      <div class="statusrow"><span class="sbadge s-build">Build</span><span>Fit-and-signal ABM and persona expansion</span></div></div>
+    <div class="card"><h4>Convert and Compound <span class="pill">IMP + Tagetik</span></h4>
+      <div class="statusrow"><span class="sbadge s-build">Build</span><span>CRM-connected influenced-revenue measurement</span></div>
+      <div class="statusrow"><span class="sbadge s-later">Later</span><span>Integrated Google and LinkedIn scaling, programmatic extend</span></div></div>
+  </div>
+
+  <h3 class="sub">One honest verification item</h3>
+  <p>The CCH Tagetik pages run consent management that suppresses advertising and analytics tags until consent is granted, so the Insight Tag, analytics, and marketing automation could not be observed directly. They almost certainly fire after consent. We treat tracking state as a week-one verification item, because the retargeting framework depends on all-source traffic capture being confirmed before spend.</p>
+</section>
+
+<section class="view" id="how">
+  <p class="kicker">How we would run it</p>
+  <h2 class="sec">The Retargeting Play</h2>
+  <p class="lead">The one thing LinkedIn does that no other platform can, applied to the traffic you already generate. This is the ROI multiplier on your organic and paid search, and the hedge against Google getting more expensive.</p>
+
+  <h3 class="sub">LinkedIn's superpower</h3>
+  <p class="lead">Most platforms give you two blunt options: retarget every website visitor, or run awareness and hope. LinkedIn is the only one that can see your website traffic from every source and layer firmographic filters on top, company size, industry, job title, seniority, tech stack, before a dollar is spent. So instead of paying to chase everyone, you stay in front of only the ICP-fit warm buyers and convert more of them.</p>
+  <figure><div class="scroll"><svg viewBox="0 0 720 250" role="img" style="min-width:620px"><g font-family="DM Sans" font-size="12">
+    <text x="80" y="26" text-anchor="middle" fill="var(--muted)" font-family="JetBrains Mono" font-size="11">ALL-SOURCE TRAFFIC</text>
+    <rect x="20" y="40" width="120" height="26" rx="5" fill="var(--chip)" stroke="var(--line)"/><text x="80" y="57" text-anchor="middle" fill="var(--soft)">Organic</text>
+    <rect x="20" y="72" width="120" height="26" rx="5" fill="var(--chip)" stroke="var(--line)"/><text x="80" y="89" text-anchor="middle" fill="var(--soft)">Paid search</text>
+    <rect x="20" y="104" width="120" height="26" rx="5" fill="var(--chip)" stroke="var(--line)"/><text x="80" y="121" text-anchor="middle" fill="var(--soft)">Email and social</text>
+    <rect x="20" y="136" width="120" height="26" rx="5" fill="var(--chip)" stroke="var(--line)"/><text x="80" y="153" text-anchor="middle" fill="var(--soft)">Direct and referral</text>
+    <path d="M140 53 C 210 53, 210 110, 280 110" fill="none" stroke="var(--barblue)" stroke-width="1.5" opacity="0.6"/>
+    <path d="M140 85 C 210 85, 210 110, 280 110" fill="none" stroke="var(--barblue)" stroke-width="1.5" opacity="0.6"/>
+    <path d="M140 117 L 280 110" fill="none" stroke="var(--barblue)" stroke-width="1.5" opacity="0.6"/>
+    <path d="M140 149 C 210 149, 210 110, 280 110" fill="none" stroke="var(--barblue)" stroke-width="1.5" opacity="0.6"/>
+    <rect x="280" y="82" width="170" height="56" rx="10" fill="var(--barblue)" opacity="0.14" stroke="var(--blue)"/>
+    <text x="365" y="106" text-anchor="middle" fill="var(--blue-text)" font-family="Archivo Black" font-size="12">LinkedIn sees it all</text>
+    <text x="365" y="126" text-anchor="middle" fill="var(--soft)" font-size="11">and layers ICP filters</text>
+    <path d="M450 110 L 545 110" fill="none" stroke="var(--barcanopy)" stroke-width="2"/>
+    <rect x="545" y="82" width="155" height="56" rx="10" fill="var(--barcanopy)" opacity="0.12" stroke="var(--canopy)"/>
+    <text x="622" y="106" text-anchor="middle" fill="var(--canopy-text)" font-family="Archivo Black" font-size="12">ICP-fit only</text>
+    <text x="622" y="126" text-anchor="middle" fill="var(--soft)" font-size="11">stay in front, convert</text>
+    <text x="80" y="200" fill="var(--muted)" font-size="11.5">Other platforms: retarget everyone (wasteful) or run awareness only (unmeasurable). Neither qualifies before spend.</text>
+  </g></svg></div>
+  <figcaption>The firmographic filter is the difference between paying to reach every visitor and paying only for the ICP-fit ones.</figcaption></figure>
+
+  <h3 class="sub">Why this raises the ROI of everything else</h3>
+  <p class="lead">Google and organic are doing the expensive work of bringing buyers to the site. Right now most of that warm traffic leaves without a qualified follow-up. Retargeting converts more of the same traffic without paying Google more, so the return on every search and content dollar goes up. It also hedges two pressures bearing down on paid search: rising cost per click, and AI answers and summaries reducing the clicks that reach the site at all. When each click gets scarcer and dearer, converting more of the ones you already earn is the highest-leverage move available.</p>
+  <div class="grid g3" style="margin-top:10px">
+    <div class="card"><h4>Google brings it</h4><p class="small">A substantial paid search program plus massive organic put ICP companies on the site every day.</p></div>
+    <div class="card"><h4>LinkedIn qualifies it</h4><p class="small">Firmographic filters keep the follow-up on ICP-fit warm buyers and stay in front of them through the cycle.</p></div>
+    <div class="card"><h4>The blended return rises</h4><p class="small">More conversions from the same traffic, and a hedge as clicks get scarcer and CPCs climb.</p></div>
+  </div>
+
+  <h3 class="sub">A six-month retargeting framework</h3>
+  <p class="lead">Staged, so each month builds on proof rather than spend. A view of how we would sequence it.</p>
+  <figure><div class="scroll"><svg viewBox="0 0 760 270" role="img" style="min-width:680px"><g font-family="DM Sans" font-size="11.5">
+    <g font-family="JetBrains Mono" font-size="10.5" fill="var(--muted)">
+      <text x="150" y="24">M1</text><text x="250" y="24">M2</text><text x="350" y="24">M3</text><text x="450" y="24">M4</text><text x="550" y="24">M5</text><text x="650" y="24">M6</text>
+    </g>
+    <rect x="130" y="34" width="180" height="28" rx="5" fill="var(--barmoss)"/><text x="140" y="52" fill="#0A0A0C" font-weight="700" font-size="11">Foundation and capture</text>
+    <rect x="230" y="70" width="180" height="28" rx="5" fill="var(--barmoss)" opacity="0.85"/><text x="240" y="88" fill="#0A0A0C" font-weight="700" font-size="11">Segment audiences</text>
+    <rect x="330" y="106" width="200" height="28" rx="5" fill="var(--barblue)"/><text x="340" y="124" fill="#0A0A0C" font-weight="700" font-size="11">Sequenced nurture</text>
+    <rect x="430" y="142" width="220" height="28" rx="5" fill="var(--barblue)" opacity="0.8"/><text x="440" y="160" fill="#0A0A0C" font-weight="700" font-size="11">ABM and persona expansion</text>
+    <rect x="530" y="178" width="180" height="28" rx="5" fill="var(--barclay)"/><text x="540" y="196" fill="#0A0A0C" font-weight="700" font-size="11">Signal to sales</text>
+    <rect x="620" y="214" width="90" height="28" rx="5" fill="var(--barcanopy)"/><text x="630" y="232" fill="#0A0A0C" font-weight="700">Measure</text>
+    <text x="20" y="52" fill="var(--soft)">Set up</text><text x="20" y="124" fill="var(--soft)">Convert</text><text x="20" y="232" fill="var(--soft)">Prove</text>
+  </g></svg></div>
+  <figcaption>Foundation and segmentation first, conversion sequencing next, then the account-based overlay and signal activation, with measurement running throughout and formalized by Month 6.</figcaption></figure>
+  <div class="grid g2" style="margin-top:6px">
+    <div class="card"><h4>Months 1 to 2, set up</h4><p class="small">Confirm all-source traffic capture, define ICP firmographic filters and suppression lists, then split the warm pool by fit and by funnel stage: pricing and demo visitors, content engagers, early awareness. Different message for each.</p></div>
+    <div class="card"><h4>Months 3 to 4, convert</h4><p class="small">Sequence the follow-up: trust-building for mid-funnel, offer and demo for bottom-funnel, with frequency managed so you stay present without fatiguing. Then overlay named accounts and begin persona expansion within the ones already engaging.</p></div>
+    <div class="card"><h4>Month 5, activate signal</h4><p class="small">Score account movement, surface the hidden-pipeline list of heavily engaged accounts with no deal yet, and hand it to sales for signal-triggered outreach.</p></div>
+    <div class="card"><h4>Month 6, measure and scale</h4><p class="small">Deliver the influenced-revenue view, cut the non-ICP waste the filters exposed, scale what converts, and feed the result back into the filters and creative.</p></div>
+  </div>
+
+  <h3 class="sub">The signals this motion produces</h3>
+  <p class="lead">The framework is not just cheaper conversion. It generates account-level intelligence you cannot get from click reports.</p>
+  <div class="grid g3" style="margin-top:10px">
+    <div class="card" style="border-left:4px solid var(--barblue)"><h4>Account movement</h4><p class="small">Watch target accounts move from unaware to aware to engaged to active pipeline, as counts and as named accounts. The leading indicator that the motion is working before deals close.</p></div>
+    <div class="card" style="border-left:4px solid var(--barmoss)"><h4>Engagement scoring</h4><p class="small">Which accounts are surging, how often, on what. A live view of who is leaning in, so budget and outreach concentrate where intent is real.</p></div>
+    <div class="card" style="border-left:4px solid var(--barcanopy)"><h4>Persona expansion</h4><p class="small">Inside accounts already engaging, find and reach the rest of the buying committee, the controller, the head of tax, the ESG lead, so a single engaged contact becomes full account coverage.</p></div>
+  </div>
+
+  <h3 class="sub">Attach revenue, not clicks</h3>
+  <p class="lead">You run a CRM, which is the whole game for measurement. Connect it once and deal data matches back to the accounts that saw or engaged with the ads, so the report becomes influenced pipeline and closed-won rather than impressions.</p>
+  <figure><div class="scroll"><svg viewBox="0 0 720 170" role="img" style="min-width:600px"><g font-family="DM Sans" font-size="12.5">
+    <rect x="20" y="55" width="180" height="60" rx="10" fill="var(--chip)" stroke="var(--line)"/><text x="110" y="82" text-anchor="middle" fill="var(--soft)">Ad engagement</text><text x="110" y="100" text-anchor="middle" fill="var(--muted)" font-size="11">impressions, clicks, visits</text>
+    <text x="235" y="90" fill="var(--muted)" font-size="20">+</text>
+    <rect x="270" y="55" width="150" height="60" rx="10" fill="var(--chip)" stroke="var(--line)"/><text x="345" y="82" text-anchor="middle" fill="var(--soft)">CRM deals</text><text x="345" y="100" text-anchor="middle" fill="var(--muted)" font-size="11">HubSpot or Salesforce</text>
+    <text x="440" y="90" fill="var(--canopy-text)" font-size="18">&rarr;</text>
+    <rect x="470" y="35" width="230" height="100" rx="10" fill="var(--barcanopy)" opacity="0.12" stroke="var(--canopy)"/>
+    <text x="585" y="62" text-anchor="middle" fill="var(--canopy-text)" font-family="Archivo Black" font-size="13">Influenced revenue</text>
+    <text x="585" y="86" text-anchor="middle" fill="var(--soft)" font-size="11.5">pipeline and closed-won</text>
+    <text x="585" y="104" text-anchor="middle" fill="var(--soft)" font-size="11.5">campaign influence score</text>
+    <text x="585" y="122" text-anchor="middle" fill="var(--soft)" font-size="11.5">hidden pipeline for sales</text>
+  </g></svg></div>
+  <figcaption>Composed on DemandSense, our own signal platform. We say so plainly.</figcaption></figure>
+  <div class="videowrap"><iframe loading="lazy" src="https://www.youtube-nocookie.com/embed/7Pqs4jgyZA4" title="DemandSense influenced revenue walkthrough" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe></div>
+
+  <h3 class="sub">What we would report, and what we would not promise</h3>
+  <div class="grid g2" style="margin-top:12px">
+    <div class="card"><h4>We report</h4><p class="small">Warm-pool conversion and the ROI lift on existing traffic. Account movement, exposure, and engagement scoring. With the CRM connected, influenced pipeline, closed-won, a campaign influence score, and the hidden-pipeline list.</p></div>
+    <div class="card"><h4>We would not promise</h4><p class="small">We will not reduce an enterprise program to a first-touch cost-per-lead scoreboard. We will not claim full econometric marketing-mix modeling, a specialist discipline. We will not pretend one channel gets sole credit for a multi-touch deal. Reporting is only as good as the conversion capture underneath it, so events get verified in week one.</p></div>
+  </div>
+  <div class="why" style="margin-top:14px"><b>For a long CFO cycle:</b> the first sixty days are read on account penetration, persona reach, and repeat engagement, the leading indicators that show the motion working while pipeline forms, not booked calls alone.</div>
+
+  <h3 class="sub">Worth a look</h3>
+  <div class="reslist">
+    <a class="reslink" href="https://impactable.marketing/marketing-ecosystem" target="_blank" rel="noopener"><span class="rk">How it connects</span><span><span class="rt">The marketing ecosystem</span><br><span class="rd">How LinkedIn reads signal off every other channel and runs as one system.</span></span></a>
+    <a class="reslink" href="https://impactable.marketing/linkedin-scale" target="_blank" rel="noopener"><span class="rk">Retargeting</span><span><span class="rt">Scaling LinkedIn Ads</span><br><span class="rd">How we structure warm retargeting and expansion for enterprise accounts.</span></span></a>
+    <a class="reslink" href="https://impactable-case-studies.vercel.app/" target="_blank" rel="noopener"><span class="rk">Proof</span><span><span class="rt">Case studies</span><br><span class="rd">Warm-traffic activation and ICP-fit filtering in practice, including HeyReach.</span></span></a>
+  </div>
+</section>
+
+<section class="view" id="paths">
+  <p class="kicker">Where we fit, and how to start</p>
+  <h2 class="sec">Paths Forward</h2>
+  <h3 class="sub">Where we fit</h3>
+  <p class="lead">You are a Gartner Leader with a mature demand engine and a top of funnel that already works. We are not here to rebuild it. We fit precisely on the one layer that turns that traffic into more pipeline: a segmented LinkedIn retargeting framework that sees your all-source warm traffic, filters it to the ICP-fit buyers, and keeps converting them, then the account-based and measurement layers that prove it. That is a sharp, additive motion on a strong machine, and it is the honest scope of what we would take on first.</p>
+
+  <h3 class="sub">Graduation triggers, before more budget</h3>
+  <div class="scroll"><table>
+    <thead><tr><th>Layer</th><th>Before we add more budget, we want to see</th></tr></thead>
+    <tbody>
+      <tr><td><b>Warm retargeting</b></td><td>ICP-fit warm conversions above the current baseline, and non-ICP waste visibly cut by the filters.</td></tr>
+      <tr><td><b>ABM and persona expansion</b></td><td>Target accounts moving from aware to engaged, and coverage widening across the buying committee.</td></tr>
+      <tr><td><b>Measurement</b></td><td>Influenced pipeline visible in the CRM and the hidden-pipeline list flowing to sales.</td></tr>
+      <tr><td><b>Before scaling to Extend</b></td><td>A qualified, proven pool worth extending against with programmatic or Meta.</td></tr>
+    </tbody>
+  </table></div>
+
+  <h3 class="sub">Three scoped options, each earned by the one below</h3>
+  <div class="scroll"><table class="matrix">
+    <thead><tr>
+      <th class="rowlabel"></th>
+      <th class="rechead"><span class="recpill">Recommended for CCH Tagetik</span><br><span class="opthead">Option 1</span><span class="optprice">The retargeting framework</span><span class="optprice">Scoped on the call</span></th>
+      <th><span class="opthead">Option 2</span><span class="optprice">Add ABM and proof</span><span class="optprice">Scoped on the call</span></th>
+      <th><span class="opthead">Option 3</span><span class="optprice">Integrated scale</span><span class="optprice">Scoped on the call</span></th>
+    </tr></thead>
+    <tbody>
+      <tr><td class="rowlabel">The motion</td><td class="rec">All-source warm traffic captured and firmographically filtered to ICP, segmented and staged over six months</td><td>Everything in Option 1, plus fit-and-signal ABM and persona expansion in engaged accounts</td><td>Everything in Option 2, plus integrated Google and LinkedIn optimization and programmatic or Meta extend</td></tr>
+      <tr><td class="rowlabel">Signals and intelligence</td><td class="rec">Account movement and engagement scoring</td><td>Adds Website Visitor ID and the signal stack composed into one account view</td><td>Full five-pool signal stack, expanded enrichment</td></tr>
+      <tr><td class="rowlabel">Measurement</td><td class="rec"><span class="pt">Baseline.</span> Warm conversion and ROI lift</td><td><span class="ck">Full.</span> CRM-connected influenced revenue and hidden pipeline</td><td><span class="ck">Full,</span> plus multi-region and multi-account reporting</td></tr>
+      <tr><td class="rowlabel">Team</td><td class="rec">Senior strategist plus channel specialist</td><td>Adds ABM and signal specialists</td><td>Dedicated senior pod</td></tr>
+      <tr><td class="rowlabel">Why it fits</td><td class="rec">Lifts the ROI of the traffic you already pay for, with the fastest proof and the least change. The smallest motion that moves the needle</td><td>Turns warm conversion into named-account pipeline and proves influenced revenue to the board</td><td>For once the framework has proven out and scale is the goal</td></tr>
+    </tbody>
+  </table></div>
+  <div class="notebar"><b>The Demand Plan you are reading was free, and it stays free.</b> Indicative fees and spend guidance are scoped on the strategy call rather than fixed here, and management fee is always separate from ad spend.</div>
+
+  <h3 class="sub">Proof that matches your situation</h3>
+  <div class="grid g3" style="margin-top:14px">
+    <div class="card"><h4>HeyReach</h4><p class="small">13x ROAS, 158 customers. Organic-heavy, with prior paid bringing cheap sign-ups that churned. Signal analysis found about 23 percent of site traffic carried strong ICP fit.</p><div class="why"><b>Why this one:</b> the closest match. Warm traffic arriving in volume, not qualified. We filtered to the ICP-fit slice and converted that instead of paying to reach everyone.</div><a class="golink" href="https://impactable-case-studies.vercel.app/heyreach.html" target="_blank" rel="noopener">Read the full HeyReach case study &rarr;</a></div>
+    <div class="card"><h4>Kong</h4><p class="small">Cost per lead from about $1,000 to $111, $663K pipeline, multi-region.</p><div class="why"><b>Why this one:</b> enterprise, global, and efficiency-led, the same shape as concentrating spend on the accounts that matter across regions.</div><a class="golink" href="https://impactable-case-studies.vercel.app/kong.html" target="_blank" rel="noopener">Read the full Kong case study &rarr;</a></div>
+    <div class="card"><h4>Vertical-AI SaaS</h4><p class="small">21.11x ROAS, $389K closed-won, $805K pipeline in 90 days.</p><div class="why"><b>Why this one:</b> the revenue-attribution story. When the question is prove the influenced revenue, this is the answer.</div><a class="golink" href="https://impactable-case-studies.vercel.app/sketchdeck.html" target="_blank" rel="noopener">Read the full case study &rarr;</a></div>
+  </div>
+
+  <p style="margin-top:18px"><a class="btn ghost" href="https://impactable-case-studies.vercel.app/" target="_blank" rel="noopener">See all seven case studies &rarr;</a></p>
+
+  <h3 class="sub">The channels we would run</h3>
+  <p class="lead">The retargeting framework is the entry, but the system behind it spans every channel, sequenced so each one makes the next cheaper. What we can run for you as the engagement grows.</p>
+  <div class="chstack">
+    <div class="chcard connect"><div class="chhead"><span class="chlabel">Connect</span><h4>LinkedIn: retargeting, ABM, Thought Leader Ads</h4><span class="chtags">the hub, the entry</span></div><p>Firmographic retargeting of all-source warm traffic, fit-and-signal ABM on named accounts, and Thought Leader Ads that amplify your practitioner and analyst content. The layer that reads signal off every other channel.</p></div>
+    <div class="chcard capture"><div class="chhead"><span class="chlabel">Capture</span><h4>Google paid search</h4><span class="chtags">already running</span></div><p>Your existing program, optimized and tied into the retargeting pool: category, regulatory, brand defense, and selective conquest, so every click is caught and re-engaged rather than lost.</p></div>
+    <div class="chcard create"><div class="chhead"><span class="chlabel">Create</span><h4>Content and thought leadership</h4><span class="chtags">the fuel</span></div><p>Practitioner and SME content from the company page and executives. The cheapest reach in the system and the fuel that keeps the retargeting pool full.</p></div>
+    <div class="chcard extend"><div class="chhead"><span class="chlabel">Extend</span><h4>Meta and programmatic</h4><span class="chtags">once qualified</span></div><p>Account-based air cover across display, native, and connected TV, run only once LinkedIn has built a qualified pool worth extending against.</p></div>
+    <div class="chcard activate"><div class="chhead"><span class="chlabel">Activate</span><h4>Outreach and nurture</h4><span class="chtags">signal-triggered</span></div><p>Signal-triggered LinkedIn and email outreach on accounts leaning in, and a clean handoff of named accounts to your sales team.</p></div>
+    <div class="chcard" style="border-left-color:var(--barnavy)"><div class="chhead"><span class="chlabel" style="color:var(--blue-text)">Intelligence</span><h4>The data layer</h4><span class="chtags">underneath all of it</span></div><p>DemandSense signal composition, Website Visitor ID, and CAPI plus offline conversion upload so revenue attaches to campaigns. Our own software.</p></div>
+  </div>
+
+  <h3 class="sub">The team on your account</h3>
+  <div class="grid g2">
+    <div class="card"><h4>Your pod</h4><p class="small">A senior strategist owning the motion, LinkedIn and Google channel specialists, a signal and ABM specialist, and a reporting analyst. Dedicated to your account, not spread thin across dozens.</p></div>
+    <div class="card"><h4>Behind them</h4><p class="small">More than 20 LinkedIn-certified insiders, more than any agency, across a team of 84. A LinkedIn Marketing Partner from the first cohort and a CAPI Certified Partner.</p></div>
+  </div>
+
+  <h3 class="sub">What ongoing management looks like</h3>
+  <p class="lead">Onboarding is a one-time arc; the engagement is a recurring loop that compounds. We diagnose and set strategy once, then recalibrate, implement, prove, and compound every quarter.</p>
+  <figure><div class="scroll"><svg viewBox="0 0 720 130" role="img" style="min-width:600px"><g font-family="DM Sans" font-size="12.5">
+    <rect x="15" y="45" width="150" height="42" rx="8" fill="var(--barmoss)" opacity="0.85"/><text x="90" y="71" text-anchor="middle" fill="#0A0A0C" font-weight="700">Recalibrate</text>
+    <text x="178" y="71" fill="var(--muted)" font-size="16">&rarr;</text>
+    <rect x="198" y="45" width="150" height="42" rx="8" fill="var(--barblue)" opacity="0.85"/><text x="273" y="71" text-anchor="middle" fill="#0A0A0C" font-weight="700">Implement</text>
+    <text x="361" y="71" fill="var(--muted)" font-size="16">&rarr;</text>
+    <rect x="381" y="45" width="150" height="42" rx="8" fill="var(--barclay)" opacity="0.9"/><text x="456" y="71" text-anchor="middle" fill="#0A0A0C" font-weight="700">Prove</text>
+    <text x="544" y="71" fill="var(--muted)" font-size="16">&rarr;</text>
+    <rect x="564" y="45" width="150" height="42" rx="8" fill="var(--barcanopy)"/><text x="639" y="71" text-anchor="middle" fill="#0A0A0C" font-weight="700">Compound</text>
+    <path d="M639 45 C 639 20, 90 20, 90 45" fill="none" stroke="var(--line-strong)" stroke-width="1.5" stroke-dasharray="4 4"/>
+    <text x="365" y="16" text-anchor="middle" fill="var(--muted)" font-family="JetBrains Mono" font-size="10.5">the quarterly loop</text>
+  </g></svg></div><figcaption>Diagnose, Strategy, and Test run once at onboarding; the loop above repeats every quarter.</figcaption></figure>
+  <div class="grid g2">
+    <div class="card"><h4>Every month</h4><p class="small">Campaign optimization and a performance report: spend, funnel, conversion events, audience movement, and the next set of tests.</p></div>
+    <div class="card"><h4>Every quarter</h4><p class="small">Deeper diagnostics, audience segment intelligence, channel efficiency, and messaging performance, rolled into an Impact Report that ties the motion to pipeline and revenue for the board.</p></div>
+  </div>
+
+  <h3 class="sub">Built for enterprise</h3>
+  <p class="lead">Multi-channel, multi-geography, multi-account, at the scale a Wolters Kluwer division needs.</p>
+  <div class="statbar">
+    <div class="stat"><div class="n">$5k&ndash;$500k+</div><div class="l">Monthly ad spend managed, per account</div></div>
+    <div class="stat"><div class="n">$50M+</div><div class="l">B2B ad spend managed to date</div></div>
+    <div class="stat"><div class="n">200+</div><div class="l">B2B campaigns run</div></div>
+    <div class="stat"><div class="n">4.5</div><div class="l">Clutch rating</div></div>
+  </div>
+  <div class="grid g2">
+    <div class="card"><h4>Reach and geography</h4><p class="small">Multi-region campaigns across North America, Western Europe, and beyond, multi-account structures, and multi-language creative, coordinated as one motion with one measurement layer.</p></div>
+    <div class="card"><h4>Standing credentials</h4><p class="small">LinkedIn Marketing Partner (first cohort), CAPI Certified Partner, more than 20 LinkedIn-certified insiders, a team of 84, and B2B Marketing's Thought Leader of the Year 2026. DemandSense and Website Visitor ID are our own software.</p></div>
+  </div>
+
+  <div class="cta dark-panel">
+    <h3>Convert the traffic you already pay for</h3>
+    <p>We would stand up the retargeting framework on the traffic you already have, show you the ROI lift and the account movement, then expand to ABM and scale as the numbers come in. That is the whole plan, and it starts with a conversation.</p>
+    <a class="btn primary" href="https://landbot.online/v3/H-2201411-ZNNL8EM9RF7C2XAC/index.html" target="_blank" rel="noopener">Book the strategy call</a>
+  </div>
+
+  <p class="small" style="margin-top:24px">Built from public sources with no account access. Ad presence, competitor creative, martech, follower counts, and analyst positions were verified directly and are current as of the pull; estimates are indicative, not forecasts; open questions are flagged rather than filled in. No ad spend figures are asserted anywhere. DemandSense and Website Visitor ID are our own software. Follower count reflects the main CCH Tagetik page; geography defaults to North America plus Western Europe pending confirmation of remit.</p>
+</section>
+
+</div>
+
+<script>
+(function(){
+  var views=['overview','whitespace','targeting','ecosystem','how','paths'];
+  function show(id){
+    if(views.indexOf(id)<0){id='overview';}
+    document.querySelectorAll('.view').forEach(function(v){v.classList.toggle('active',v.id===id);});
+    document.querySelectorAll('.tab').forEach(function(t){t.classList.toggle('active',t.getAttribute('data-view')===id);});
+    if(history.replaceState){history.replaceState(null,'', '#'+id);}
+    window.scrollTo({top:0,behavior:'instant'});
+  }
+  document.querySelectorAll('.tab').forEach(function(t){t.addEventListener('click',function(){show(t.getAttribute('data-view'));});});
+  document.querySelectorAll('[data-goto]').forEach(function(el){el.addEventListener('click',function(){show(el.getAttribute('data-goto'));});});
+  window.addEventListener('hashchange',function(){show(location.hash.replace('#',''));});
+  if(location.hash){show(location.hash.replace('#',''));}
+  var b=document.getElementById('themeBtn');var saved=null;try{saved=localStorage.getItem('imp_theme');}catch(e){}
+  if(saved){document.documentElement.setAttribute('data-theme',saved);}
+  function lab(){b.textContent=document.documentElement.getAttribute('data-theme')==='dark'?'Light':'Dark';}
+  lab();
+  b.addEventListener('click',function(){var n=document.documentElement.getAttribute('data-theme')==='dark'?'light':'dark';document.documentElement.setAttribute('data-theme',n);try{localStorage.setItem('imp_theme',n);}catch(e){}lab();});
+})();
+</script>
+</body>
+</html>
